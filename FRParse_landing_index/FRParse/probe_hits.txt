@@ -1,0 +1,1204 @@
+﻿Keyword hits (property/field/type/path)
+================================================
+ParseMode: Full
+
+PROP  $.PlayerData = ValueCollection (IEnumerable, sampleCount~3)
+TYPE  $.Eliminations :: System.Collections.Generic.List`1[[FortniteReplayReader.Models.Events.PlayerElimination, FortniteReplayReader, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+PROP  $.Stats.DamageToPlayers = 412
+PROP  $.TeamStats.TotalPlayers = 100
+PROP  $.GameData.MaxPlayers = 100
+PROP  $.GameData.TeamSize = 50
+PROP  $.GameData.TotalPlayerStructures = 1
+PROP  $.GameData.SafeZonesStartTime = null
+PROP  $.GameData.WinningPlayerIds = null
+TYPE  $.PlayerData :: System.Collections.Generic.Dictionary`2+ValueCollection[[System.UInt32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[FortniteReplayReader.Models.PlayerData, FortniteReplayReader, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+PROP  $.MapData.SafeZones = List`1 (IEnumerable, sampleCount~3)
+PROP  $.MapData.WorldGridTotalSize = Unreal.Core.Models.FVector2D
+PROP  $.Info.TotalDataSizeInBytes = 0
+TYPE  $.Eliminations[0] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[0].IsValidLocation = True
+TYPE  $.Eliminations[1] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[1].IsValidLocation = True
+TYPE  $.Eliminations[2] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[2].IsValidLocation = True
+TYPE  $.Eliminations[3] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[3].IsValidLocation = True
+TYPE  $.Eliminations[4] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[4].IsValidLocation = True
+TYPE  $.Eliminations[5] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[5].IsValidLocation = True
+TYPE  $.Eliminations[6] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[6].IsValidLocation = True
+TYPE  $.Eliminations[7] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[7].IsValidLocation = True
+TYPE  $.Eliminations[8] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[8].IsValidLocation = True
+TYPE  $.Eliminations[9] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[9].IsValidLocation = True
+TYPE  $.Eliminations[10] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[10].IsValidLocation = True
+TYPE  $.Eliminations[11] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[11].IsValidLocation = True
+TYPE  $.Eliminations[12] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[12].IsValidLocation = True
+TYPE  $.Eliminations[13] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[13].IsValidLocation = True
+TYPE  $.Eliminations[14] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[14].IsValidLocation = True
+TYPE  $.Eliminations[15] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[15].IsValidLocation = True
+TYPE  $.Eliminations[16] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[16].IsValidLocation = True
+TYPE  $.Eliminations[17] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[17].IsValidLocation = True
+TYPE  $.Eliminations[18] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[18].IsValidLocation = True
+TYPE  $.Eliminations[19] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[19].IsValidLocation = True
+TYPE  $.Eliminations[20] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[20].IsValidLocation = True
+TYPE  $.Eliminations[21] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[21].IsValidLocation = True
+TYPE  $.Eliminations[22] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[22].IsValidLocation = True
+TYPE  $.Eliminations[23] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[23].IsValidLocation = True
+TYPE  $.Eliminations[24] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[24].IsValidLocation = True
+TYPE  $.Eliminations[25] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[25].IsValidLocation = True
+TYPE  $.Eliminations[26] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[26].IsValidLocation = True
+TYPE  $.Eliminations[27] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[27].IsValidLocation = True
+TYPE  $.Eliminations[28] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[28].IsValidLocation = True
+TYPE  $.Eliminations[29] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[29].IsValidLocation = True
+TYPE  $.Eliminations[30] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[30].IsValidLocation = True
+TYPE  $.Eliminations[31] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[31].IsValidLocation = True
+TYPE  $.Eliminations[32] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[32].IsValidLocation = True
+TYPE  $.Eliminations[33] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[33].IsValidLocation = True
+TYPE  $.Eliminations[34] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[34].IsValidLocation = True
+TYPE  $.Eliminations[35] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[35].IsValidLocation = True
+TYPE  $.Eliminations[36] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[36].IsValidLocation = True
+TYPE  $.Eliminations[37] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[37].IsValidLocation = True
+TYPE  $.Eliminations[38] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[38].IsValidLocation = True
+TYPE  $.Eliminations[39] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[39].IsValidLocation = True
+TYPE  $.Eliminations[40] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[40].IsValidLocation = True
+TYPE  $.Eliminations[41] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[41].IsValidLocation = True
+TYPE  $.Eliminations[42] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[42].IsValidLocation = True
+TYPE  $.Eliminations[43] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[43].IsValidLocation = True
+TYPE  $.Eliminations[44] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[44].IsValidLocation = True
+TYPE  $.Eliminations[45] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[45].IsValidLocation = True
+TYPE  $.Eliminations[46] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[46].IsValidLocation = True
+TYPE  $.Eliminations[47] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[47].IsValidLocation = True
+TYPE  $.Eliminations[48] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[48].IsValidLocation = True
+TYPE  $.Eliminations[49] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[49].IsValidLocation = True
+TYPE  $.Eliminations[50] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[50].IsValidLocation = True
+TYPE  $.Eliminations[51] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[51].IsValidLocation = True
+TYPE  $.Eliminations[52] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[52].IsValidLocation = True
+TYPE  $.Eliminations[53] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[53].IsValidLocation = True
+TYPE  $.Eliminations[54] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[54].IsValidLocation = True
+TYPE  $.Eliminations[55] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[55].IsValidLocation = True
+TYPE  $.Eliminations[56] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[56].IsValidLocation = True
+TYPE  $.Eliminations[57] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[57].IsValidLocation = True
+TYPE  $.Eliminations[58] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[58].IsValidLocation = True
+TYPE  $.Eliminations[59] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[59].IsValidLocation = True
+TYPE  $.Eliminations[60] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[60].IsValidLocation = True
+TYPE  $.Eliminations[61] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[61].IsValidLocation = True
+TYPE  $.Eliminations[62] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[62].IsValidLocation = True
+TYPE  $.Eliminations[63] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[63].IsValidLocation = True
+TYPE  $.Eliminations[64] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[64].IsValidLocation = True
+TYPE  $.Eliminations[65] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[65].IsValidLocation = True
+TYPE  $.Eliminations[66] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[66].IsValidLocation = True
+TYPE  $.Eliminations[67] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[67].IsValidLocation = True
+TYPE  $.Eliminations[68] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[68].IsValidLocation = True
+TYPE  $.Eliminations[69] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[69].IsValidLocation = True
+TYPE  $.Eliminations[70] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[70].IsValidLocation = True
+TYPE  $.Eliminations[71] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[71].IsValidLocation = True
+TYPE  $.Eliminations[72] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[72].IsValidLocation = True
+TYPE  $.Eliminations[73] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[73].IsValidLocation = True
+TYPE  $.Eliminations[74] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[74].IsValidLocation = True
+TYPE  $.Eliminations[75] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[75].IsValidLocation = True
+TYPE  $.Eliminations[76] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[76].IsValidLocation = True
+TYPE  $.Eliminations[77] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[77].IsValidLocation = True
+TYPE  $.Eliminations[78] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[78].IsValidLocation = True
+TYPE  $.Eliminations[79] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[79].IsValidLocation = True
+TYPE  $.Eliminations[80] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[80].IsValidLocation = True
+TYPE  $.Eliminations[81] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[81].IsValidLocation = True
+TYPE  $.Eliminations[82] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[82].IsValidLocation = True
+TYPE  $.Eliminations[83] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[83].IsValidLocation = True
+TYPE  $.Eliminations[84] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[84].IsValidLocation = True
+TYPE  $.Eliminations[85] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[85].IsValidLocation = True
+TYPE  $.Eliminations[86] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[86].IsValidLocation = True
+TYPE  $.Eliminations[87] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[87].IsValidLocation = True
+TYPE  $.Eliminations[88] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[88].IsValidLocation = True
+TYPE  $.Eliminations[89] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[89].IsValidLocation = True
+TYPE  $.Eliminations[90] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[90].IsValidLocation = True
+TYPE  $.Eliminations[91] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[91].IsValidLocation = True
+TYPE  $.Eliminations[92] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[92].IsValidLocation = True
+TYPE  $.Eliminations[93] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[93].IsValidLocation = True
+TYPE  $.Eliminations[94] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[94].IsValidLocation = True
+TYPE  $.Eliminations[95] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[95].IsValidLocation = True
+TYPE  $.Eliminations[96] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[96].IsValidLocation = True
+TYPE  $.Eliminations[97] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[97].IsValidLocation = True
+TYPE  $.Eliminations[98] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[98].IsValidLocation = True
+TYPE  $.Eliminations[99] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[99].IsValidLocation = True
+TYPE  $.Eliminations[100] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[100].IsValidLocation = True
+TYPE  $.Eliminations[101] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[101].IsValidLocation = True
+TYPE  $.Eliminations[102] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[102].IsValidLocation = True
+TYPE  $.Eliminations[103] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[103].IsValidLocation = True
+TYPE  $.Eliminations[104] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[104].IsValidLocation = True
+TYPE  $.Eliminations[105] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[105].IsValidLocation = True
+TYPE  $.Eliminations[106] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[106].IsValidLocation = True
+TYPE  $.Eliminations[107] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[107].IsValidLocation = True
+TYPE  $.Eliminations[108] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[108].IsValidLocation = True
+TYPE  $.Eliminations[109] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[109].IsValidLocation = True
+TYPE  $.Eliminations[110] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[110].IsValidLocation = True
+TYPE  $.Eliminations[111] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[111].IsValidLocation = True
+TYPE  $.Eliminations[112] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[112].IsValidLocation = True
+TYPE  $.Eliminations[113] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[113].IsValidLocation = True
+TYPE  $.Eliminations[114] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[114].IsValidLocation = True
+TYPE  $.Eliminations[115] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[115].IsValidLocation = True
+TYPE  $.Eliminations[116] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[116].IsValidLocation = True
+TYPE  $.Eliminations[117] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[117].IsValidLocation = True
+TYPE  $.Eliminations[118] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[118].IsValidLocation = True
+TYPE  $.Eliminations[119] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[119].IsValidLocation = True
+TYPE  $.Eliminations[120] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[120].IsValidLocation = True
+TYPE  $.Eliminations[121] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[121].IsValidLocation = True
+TYPE  $.Eliminations[122] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[122].IsValidLocation = True
+TYPE  $.Eliminations[123] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[123].IsValidLocation = True
+TYPE  $.Eliminations[124] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[124].IsValidLocation = True
+TYPE  $.Eliminations[125] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[125].IsValidLocation = True
+TYPE  $.Eliminations[126] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[126].IsValidLocation = True
+TYPE  $.Eliminations[127] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[127].IsValidLocation = True
+TYPE  $.Eliminations[128] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[128].IsValidLocation = True
+TYPE  $.Eliminations[129] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[129].IsValidLocation = True
+TYPE  $.Eliminations[130] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[130].IsValidLocation = True
+TYPE  $.Eliminations[131] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[131].IsValidLocation = True
+TYPE  $.Eliminations[132] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[132].IsValidLocation = True
+TYPE  $.Eliminations[133] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[133].IsValidLocation = True
+TYPE  $.Eliminations[134] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[134].IsValidLocation = True
+TYPE  $.Eliminations[135] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[135].IsValidLocation = True
+TYPE  $.Eliminations[136] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[136].IsValidLocation = True
+TYPE  $.Eliminations[137] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[137].IsValidLocation = True
+TYPE  $.Eliminations[138] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[138].IsValidLocation = True
+TYPE  $.Eliminations[139] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[139].IsValidLocation = True
+TYPE  $.Eliminations[140] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[140].IsValidLocation = True
+TYPE  $.Eliminations[141] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[141].IsValidLocation = True
+TYPE  $.Eliminations[142] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[142].IsValidLocation = True
+TYPE  $.Eliminations[143] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[143].IsValidLocation = True
+TYPE  $.Eliminations[144] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[144].IsValidLocation = True
+TYPE  $.Eliminations[145] :: FortniteReplayReader.Models.Events.PlayerElimination
+PROP  $.Eliminations[145].IsValidLocation = True
+PROP  $.Stats.Info.SizeInBytes = 64
+PROP  $.TeamStats.Info.SizeInBytes = 16
+PROP  $.TeamData[0].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[0].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[1].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[1].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[2].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[2].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[3].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[3].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[4].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[4].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[5].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[5].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[6].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[6].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[7].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[7].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[8].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[8].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[9].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[9].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[10].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[10].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[11].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[11].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[12].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[12].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[13].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[13].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[14].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[14].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[15].PlayerIds = List`1 (IEnumerable, sampleCount~3)
+PROP  $.TeamData[15].PlayerNames = List`1 (IEnumerable, sampleCount~3)
+PROP  $.TeamData[16].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[16].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[17].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[17].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[18].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[18].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[19].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[19].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[20].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[20].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[21].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[21].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[22].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[22].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[23].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[23].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[24].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[24].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[25].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[25].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[26].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[26].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[27].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[27].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[28].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[28].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[29].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[29].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[30].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[30].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[31].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[31].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[32].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[32].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[33].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[33].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[34].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[34].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[35].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[35].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[36].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[36].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[37].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[37].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[38].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[38].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[39].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[39].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[40].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[40].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[41].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[41].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[42].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[42].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[43].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[43].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[44].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[44].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[45].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[45].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[46].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[46].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[47].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[47].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[48].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[48].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[49].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[49].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[50].PlayerIds = List`1 (IEnumerable, sampleCount~2)
+PROP  $.TeamData[50].PlayerNames = List`1 (IEnumerable, sampleCount~2)
+TYPE  $.PlayerData[0] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[0].PlayerId = C5745FF1EC914B0A869C2AEBBF277849
+PROP  $.PlayerData[0].PlayerName = Agent TolgaBotƾ
+PROP  $.PlayerData[0].PlayerNameCustomOverride = null
+PROP  $.PlayerData[0].PlayerNumber = null
+PROP  $.PlayerData[0].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[0].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[1] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[1].PlayerId = A8F05ED1AAD840C99CF97D75264460B5
+PROP  $.PlayerData[1].PlayerName = сuxxl
+PROP  $.PlayerData[1].PlayerNameCustomOverride = null
+PROP  $.PlayerData[1].PlayerNumber = 2
+PROP  $.PlayerData[1].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[1].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[2] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[2].PlayerId = 217E8EC0247F44EE9EF429F4087E5587
+PROP  $.PlayerData[2].PlayerName = Mauglikos
+PROP  $.PlayerData[2].PlayerNameCustomOverride = null
+PROP  $.PlayerData[2].PlayerNumber = 0
+PROP  $.PlayerData[2].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[2].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[3] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[3].PlayerId = EC600F13F9B24192B74AF9ABBF4112DB
+PROP  $.PlayerData[3].PlayerName = rokii3k-
+PROP  $.PlayerData[3].PlayerNameCustomOverride = null
+PROP  $.PlayerData[3].PlayerNumber = 12
+PROP  $.PlayerData[3].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[3].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[4] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[4].PlayerId = FF7DCEED68A348B982E6F7952BAA01EB
+PROP  $.PlayerData[4].PlayerName = RD74 åäö
+PROP  $.PlayerData[4].PlayerNameCustomOverride = null
+PROP  $.PlayerData[4].PlayerNumber = null
+PROP  $.PlayerData[4].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[4].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[5] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[5].PlayerId = 4DCA1C6135584DE59CAF9C82743DF4D0
+PROP  $.PlayerData[5].PlayerName = Kurczak Chochlik
+PROP  $.PlayerData[5].PlayerNameCustomOverride = null
+PROP  $.PlayerData[5].PlayerNumber = 5
+PROP  $.PlayerData[5].DeathLocation = null
+PROP  $.PlayerData[5].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[6] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[6].PlayerId = FFC2F19576EE42D9A0E2103B3543D3E6
+PROP  $.PlayerData[6].PlayerName = ʙambi
+PROP  $.PlayerData[6].PlayerNameCustomOverride = null
+PROP  $.PlayerData[6].PlayerNumber = 3
+PROP  $.PlayerData[6].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[6].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[7] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[7].PlayerId = 13D2CF2DF5FD406AAFC775AE25106B69
+PROP  $.PlayerData[7].PlayerName = Duckly 22ǃ
+PROP  $.PlayerData[7].PlayerNameCustomOverride = null
+PROP  $.PlayerData[7].PlayerNumber = 11
+PROP  $.PlayerData[7].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[7].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[8] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[8].PlayerId = 192535D21A0844B682E6D0EC654845B0
+PROP  $.PlayerData[8].PlayerName = apx James 874ǃ
+PROP  $.PlayerData[8].PlayerNameCustomOverride = null
+PROP  $.PlayerData[8].PlayerNumber = 21
+PROP  $.PlayerData[8].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[8].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[9] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[9].PlayerId = 8E202832801B4E548A73D0CEF85478DE
+PROP  $.PlayerData[9].PlayerName = Twitch Enejfn_
+PROP  $.PlayerData[9].PlayerNameCustomOverride = null
+PROP  $.PlayerData[9].PlayerNumber = 25
+PROP  $.PlayerData[9].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[9].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[10] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[10].PlayerId = 723DC6AA80D24E8F9D855CE76C51C476
+PROP  $.PlayerData[10].PlayerName = Porsaat
+PROP  $.PlayerData[10].PlayerNameCustomOverride = null
+PROP  $.PlayerData[10].PlayerNumber = 4
+PROP  $.PlayerData[10].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[10].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[11] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[11].PlayerId = DE1969E2CCF645D38937A4E79C57190A
+PROP  $.PlayerData[11].PlayerName = reformed matysek
+PROP  $.PlayerData[11].PlayerNameCustomOverride = null
+PROP  $.PlayerData[11].PlayerNumber = 14
+PROP  $.PlayerData[11].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[11].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[12] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[12].PlayerId = 85C07CE7DD744080BA3A4C2DE5FFF232
+PROP  $.PlayerData[12].PlayerName = rayanfv7
+PROP  $.PlayerData[12].PlayerNameCustomOverride = null
+PROP  $.PlayerData[12].PlayerNumber = 1
+PROP  $.PlayerData[12].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[12].Locations = List`1 (IEnumerable, sampleCount~0)
+TYPE  $.PlayerData[13] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[13].PlayerId = 314AC92D120A4AF89990C6CB4205BEA5
+PROP  $.PlayerData[13].PlayerName = vilkkumiesǃ
+PROP  $.PlayerData[13].PlayerNameCustomOverride = null
+PROP  $.PlayerData[13].PlayerNumber = 9
+PROP  $.PlayerData[13].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[13].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[14] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[14].PlayerId = C3AFC459BCAE490EA0D63C5F068B850A
+PROP  $.PlayerData[14].PlayerName = Mikson 75
+PROP  $.PlayerData[14].PlayerNameCustomOverride = null
+PROP  $.PlayerData[14].PlayerNumber = 7
+PROP  $.PlayerData[14].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[14].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[15] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[15].PlayerId = CA7273E0DF874E89A643DBC0176ACE40
+PROP  $.PlayerData[15].PlayerName = sowikkǃ
+PROP  $.PlayerData[15].PlayerNameCustomOverride = null
+PROP  $.PlayerData[15].PlayerNumber = 8
+PROP  $.PlayerData[15].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[15].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[16] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[16].PlayerId = 50257A2F51A14893AE30B08C46300F90
+PROP  $.PlayerData[16].PlayerName = apx spexxy 874ǃ
+PROP  $.PlayerData[16].PlayerNameCustomOverride = null
+PROP  $.PlayerData[16].PlayerNumber = 6
+PROP  $.PlayerData[16].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[16].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[17] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[17].PlayerId = B31CF63B8C724227B71BE0B5FA56F27E
+PROP  $.PlayerData[17].PlayerName = ǃcainxv
+PROP  $.PlayerData[17].PlayerNameCustomOverride = null
+PROP  $.PlayerData[17].PlayerNumber = 10
+PROP  $.PlayerData[17].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[17].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[18] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[18].PlayerId = 6DF63AF85DB24DEABCB4E5A486B7F674
+PROP  $.PlayerData[18].PlayerName = xdlol123lolol123
+PROP  $.PlayerData[18].PlayerNameCustomOverride = null
+PROP  $.PlayerData[18].PlayerNumber = 19
+PROP  $.PlayerData[18].DeathLocation = null
+PROP  $.PlayerData[18].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[19] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[19].PlayerId = D2C4E79CAA394E4DB17F1BCADAC48FF4
+PROP  $.PlayerData[19].PlayerName = JoDeniz
+PROP  $.PlayerData[19].PlayerNameCustomOverride = null
+PROP  $.PlayerData[19].PlayerNumber = 13
+PROP  $.PlayerData[19].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[19].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[20] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[20].PlayerId = 378CA76A74A94CD8AEBBEFFC68E7B640
+PROP  $.PlayerData[20].PlayerName = ottibot
+PROP  $.PlayerData[20].PlayerNameCustomOverride = null
+PROP  $.PlayerData[20].PlayerNumber = 16
+PROP  $.PlayerData[20].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[20].Locations = List`1 (IEnumerable, sampleCount~0)
+TYPE  $.PlayerData[21] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[21].PlayerId = 2E12ABCCD36C4D4495B3E1769BE3161E
+PROP  $.PlayerData[21].PlayerName = litrixq
+PROP  $.PlayerData[21].PlayerNameCustomOverride = null
+PROP  $.PlayerData[21].PlayerNumber = null
+PROP  $.PlayerData[21].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[21].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[22] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[22].PlayerId = 920EA48FCBE64C68A4D67E649E3A2BF8
+PROP  $.PlayerData[22].PlayerName = Tiktok Ytzoofnr
+PROP  $.PlayerData[22].PlayerNameCustomOverride = null
+PROP  $.PlayerData[22].PlayerNumber = null
+PROP  $.PlayerData[22].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[22].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[23] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[23].PlayerId = 8886C23A86D84C57B867CC089D662368
+PROP  $.PlayerData[23].PlayerName = zixo 7
+PROP  $.PlayerData[23].PlayerNameCustomOverride = null
+PROP  $.PlayerData[23].PlayerNumber = null
+PROP  $.PlayerData[23].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[23].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[24] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[24].PlayerId = 957E0C35B5B04180AD8FBFAB74881ECF
+PROP  $.PlayerData[24].PlayerName = HavoK Dropsifvǃ
+PROP  $.PlayerData[24].PlayerNameCustomOverride = null
+PROP  $.PlayerData[24].PlayerNumber = null
+PROP  $.PlayerData[24].DeathLocation = null
+PROP  $.PlayerData[24].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[25] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[25].PlayerId = 689D6C841AE24AF392211EFADF38B73B
+PROP  $.PlayerData[25].PlayerName = dihh police
+PROP  $.PlayerData[25].PlayerNameCustomOverride = null
+PROP  $.PlayerData[25].PlayerNumber = 23
+PROP  $.PlayerData[25].DeathLocation = null
+PROP  $.PlayerData[25].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[26] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[26].PlayerId = AC9A086A69834C6BA6178BF24C4B39A2
+PROP  $.PlayerData[26].PlayerName = SnowzyBot
+PROP  $.PlayerData[26].PlayerNameCustomOverride = null
+PROP  $.PlayerData[26].PlayerNumber = 18
+PROP  $.PlayerData[26].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[26].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[27] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[27].PlayerId = null
+PROP  $.PlayerData[27].PlayerName = Beach Brutus
+PROP  $.PlayerData[27].PlayerNameCustomOverride = Beach Brutus
+PROP  $.PlayerData[27].PlayerNumber = null
+PROP  $.PlayerData[27].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[27].Locations = List`1 (IEnumerable, sampleCount~0)
+TYPE  $.PlayerData[28] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[28].PlayerId = D387EDC719A140E4814C3B1D9429EA2E
+PROP  $.PlayerData[28].PlayerName = Leonardoo 312
+PROP  $.PlayerData[28].PlayerNameCustomOverride = null
+PROP  $.PlayerData[28].PlayerNumber = 15
+PROP  $.PlayerData[28].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[28].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[29] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[29].PlayerId = 4172FD19461C4A3D8DCD087C8376BB71
+PROP  $.PlayerData[29].PlayerName = FA_MisterX
+PROP  $.PlayerData[29].PlayerNameCustomOverride = null
+PROP  $.PlayerData[29].PlayerNumber = 17
+PROP  $.PlayerData[29].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[29].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[30] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[30].PlayerId = B1E6584D61814DAF910F13E63C699D9E
+PROP  $.PlayerData[30].PlayerName = tripi tropi wild
+PROP  $.PlayerData[30].PlayerNameCustomOverride = null
+PROP  $.PlayerData[30].PlayerNumber = 20
+PROP  $.PlayerData[30].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[30].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[31] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[31].PlayerId = null
+PROP  $.PlayerData[31].PlayerName = Human Bill
+PROP  $.PlayerData[31].PlayerNameCustomOverride = Human Bill
+PROP  $.PlayerData[31].PlayerNumber = null
+PROP  $.PlayerData[31].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[31].Locations = List`1 (IEnumerable, sampleCount~0)
+TYPE  $.PlayerData[32] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[32].PlayerId = F2EB6CAE34434D6BA6EC159E83CC713B
+PROP  $.PlayerData[32].PlayerName = Finnscoot
+PROP  $.PlayerData[32].PlayerNameCustomOverride = null
+PROP  $.PlayerData[32].PlayerNumber = 22
+PROP  $.PlayerData[32].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[32].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[33] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[33].PlayerId = 29F76C18A7A948C29BD59A9DAD9AA2C2
+PROP  $.PlayerData[33].PlayerName = wst eisverkäufer
+PROP  $.PlayerData[33].PlayerNameCustomOverride = null
+PROP  $.PlayerData[33].PlayerNumber = null
+PROP  $.PlayerData[33].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[33].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[34] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[34].PlayerId = null
+PROP  $.PlayerData[34].PlayerName = Hush
+PROP  $.PlayerData[34].PlayerNameCustomOverride = Hush
+PROP  $.PlayerData[34].PlayerNumber = null
+PROP  $.PlayerData[34].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[34].Locations = List`1 (IEnumerable, sampleCount~0)
+TYPE  $.PlayerData[35] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[35].PlayerId = 4F545057D6544A1ABC9435D7BB67FE87
+PROP  $.PlayerData[35].PlayerName = HvK 1nvincibleǃ
+PROP  $.PlayerData[35].PlayerNameCustomOverride = null
+PROP  $.PlayerData[35].PlayerNumber = null
+PROP  $.PlayerData[35].DeathLocation = null
+PROP  $.PlayerData[35].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[36] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[36].PlayerId = 0CF4073FEC1F49D28CE3DEFA7CE82CF4
+PROP  $.PlayerData[36].PlayerName = JoshScamell
+PROP  $.PlayerData[36].PlayerNameCustomOverride = null
+PROP  $.PlayerData[36].PlayerNumber = null
+PROP  $.PlayerData[36].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[36].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[37] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[37].PlayerId = 9AEC9F2C7DD0488591F18E75A1875232
+PROP  $.PlayerData[37].PlayerName = walig 95
+PROP  $.PlayerData[37].PlayerNameCustomOverride = null
+PROP  $.PlayerData[37].PlayerNumber = null
+PROP  $.PlayerData[37].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[37].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[38] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[38].PlayerId = B3FBD235E27C44CD94F5465B3AE8E29F
+PROP  $.PlayerData[38].PlayerName = oP Kubus
+PROP  $.PlayerData[38].PlayerNameCustomOverride = null
+PROP  $.PlayerData[38].PlayerNumber = null
+PROP  $.PlayerData[38].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[38].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[39] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[39].PlayerId = 085994B0C1424297892799713A956E0C
+PROP  $.PlayerData[39].PlayerName = timm lawliet
+PROP  $.PlayerData[39].PlayerNameCustomOverride = null
+PROP  $.PlayerData[39].PlayerNumber = null
+PROP  $.PlayerData[39].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[39].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[40] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[40].PlayerId = 07606330C8EB4CBB88F214476B9BA950
+PROP  $.PlayerData[40].PlayerName = ObscureTable2010
+PROP  $.PlayerData[40].PlayerNameCustomOverride = null
+PROP  $.PlayerData[40].PlayerNumber = null
+PROP  $.PlayerData[40].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[40].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[41] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[41].PlayerId = 25B885B5E552470A91170BFF16AE81F5
+PROP  $.PlayerData[41].PlayerName = geeorgeʕᵒᴥᵒʔ
+PROP  $.PlayerData[41].PlayerNameCustomOverride = null
+PROP  $.PlayerData[41].PlayerNumber = null
+PROP  $.PlayerData[41].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[41].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[42] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[42].PlayerId = DCB915808DB843BB9AF6BA7987018314
+PROP  $.PlayerData[42].PlayerName = Itxchi 87
+PROP  $.PlayerData[42].PlayerNameCustomOverride = null
+PROP  $.PlayerData[42].PlayerNumber = null
+PROP  $.PlayerData[42].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[42].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[43] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[43].PlayerId = 365D226C4BA4472AAC9D422FCAB3416F
+PROP  $.PlayerData[43].PlayerName = Fr0gskizZz
+PROP  $.PlayerData[43].PlayerNameCustomOverride = null
+PROP  $.PlayerData[43].PlayerNumber = null
+PROP  $.PlayerData[43].DeathLocation = null
+PROP  $.PlayerData[43].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[44] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[44].PlayerId = 51AFD5BC8C0649D8BA300708BC888FC1
+PROP  $.PlayerData[44].PlayerName = mystic fvǃ
+PROP  $.PlayerData[44].PlayerNameCustomOverride = null
+PROP  $.PlayerData[44].PlayerNumber = null
+PROP  $.PlayerData[44].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[44].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[45] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[45].PlayerId = BA83D1FDD6D74D2C9ABDBD179F457069
+PROP  $.PlayerData[45].PlayerName = bergfnǃ
+PROP  $.PlayerData[45].PlayerNameCustomOverride = null
+PROP  $.PlayerData[45].PlayerNumber = null
+PROP  $.PlayerData[45].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[45].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[46] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[46].PlayerId = 27E54BAFF2524C059BB161B213054668
+PROP  $.PlayerData[46].PlayerName = el guru sunny
+PROP  $.PlayerData[46].PlayerNameCustomOverride = null
+PROP  $.PlayerData[46].PlayerNumber = null
+PROP  $.PlayerData[46].DeathLocation = null
+PROP  $.PlayerData[46].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[47] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[47].PlayerId = 6354C9676A494CD18F5E2811721AFF47
+PROP  $.PlayerData[47].PlayerName = rzm 90
+PROP  $.PlayerData[47].PlayerNameCustomOverride = null
+PROP  $.PlayerData[47].PlayerNumber = null
+PROP  $.PlayerData[47].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[47].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[48] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[48].PlayerId = E2662778E5044657B3161EA6F4AF838F
+PROP  $.PlayerData[48].PlayerName = DEVI.8core
+PROP  $.PlayerData[48].PlayerNameCustomOverride = null
+PROP  $.PlayerData[48].PlayerNumber = null
+PROP  $.PlayerData[48].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[48].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[49] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[49].PlayerId = B0FFB36E54EC474C81CAE35FDB1F59CA
+PROP  $.PlayerData[49].PlayerName = skar2304
+PROP  $.PlayerData[49].PlayerNameCustomOverride = null
+PROP  $.PlayerData[49].PlayerNumber = null
+PROP  $.PlayerData[49].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[49].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[50] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[50].PlayerId = DB7AFF3258D14EF3A955BA52EB05F886
+PROP  $.PlayerData[50].PlayerName = wrs anton611
+PROP  $.PlayerData[50].PlayerNameCustomOverride = null
+PROP  $.PlayerData[50].PlayerNumber = null
+PROP  $.PlayerData[50].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[50].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[51] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[51].PlayerId = E2235C7F598349699B7CB173E4610116
+PROP  $.PlayerData[51].PlayerName = zammÿǃ
+PROP  $.PlayerData[51].PlayerNameCustomOverride = null
+PROP  $.PlayerData[51].PlayerNumber = null
+PROP  $.PlayerData[51].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[51].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[52] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[52].PlayerId = 5BAE895596724289A859ECC13DDB853F
+PROP  $.PlayerData[52].PlayerName = PumpkinGlobal
+PROP  $.PlayerData[52].PlayerNameCustomOverride = null
+PROP  $.PlayerData[52].PlayerNumber = null
+PROP  $.PlayerData[52].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[52].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[53] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[53].PlayerId = 42A219DC5B0D485C99AA317B4C82056B
+PROP  $.PlayerData[53].PlayerName = Nadem nani wala
+PROP  $.PlayerData[53].PlayerNameCustomOverride = null
+PROP  $.PlayerData[53].PlayerNumber = null
+PROP  $.PlayerData[53].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[53].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[54] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[54].PlayerId = 113B735D5C564697BCDDFE4C46337B39
+PROP  $.PlayerData[54].PlayerName = Mаgnum.
+PROP  $.PlayerData[54].PlayerNameCustomOverride = null
+PROP  $.PlayerData[54].PlayerNumber = null
+PROP  $.PlayerData[54].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[54].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[55] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[55].PlayerId = 20F844E5A21249EC81D7F2CD8A646375
+PROP  $.PlayerData[55].PlayerName = kudotryonaǃ
+PROP  $.PlayerData[55].PlayerNameCustomOverride = null
+PROP  $.PlayerData[55].PlayerNumber = null
+PROP  $.PlayerData[55].DeathLocation = null
+PROP  $.PlayerData[55].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[56] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[56].PlayerId = F45DE6F06DA844238E4C6BD733BAEBE1
+PROP  $.PlayerData[56].PlayerName = dostepny 17ǃ
+PROP  $.PlayerData[56].PlayerNameCustomOverride = null
+PROP  $.PlayerData[56].PlayerNumber = null
+PROP  $.PlayerData[56].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[56].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[57] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[57].PlayerId = AFBB2B699DC9476E817FDFEF1D6069DD
+PROP  $.PlayerData[57].PlayerName = Dгizzy Drakeǃ
+PROP  $.PlayerData[57].PlayerNameCustomOverride = null
+PROP  $.PlayerData[57].PlayerNumber = null
+PROP  $.PlayerData[57].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[57].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[58] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[58].PlayerId = A219FE58AAF0460196131919A752BBFC
+PROP  $.PlayerData[58].PlayerName = CN D2san 381
+PROP  $.PlayerData[58].PlayerNameCustomOverride = null
+PROP  $.PlayerData[58].PlayerNumber = null
+PROP  $.PlayerData[58].DeathLocation = null
+PROP  $.PlayerData[58].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[59] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[59].PlayerId = 233E9A4530E14C42B62157D9714023DB
+PROP  $.PlayerData[59].PlayerName = supreme-1v4
+PROP  $.PlayerData[59].PlayerNameCustomOverride = null
+PROP  $.PlayerData[59].PlayerNumber = null
+PROP  $.PlayerData[59].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[59].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[60] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[60].PlayerId = E2FF9EE00DD742D297D7FDD11485D699
+PROP  $.PlayerData[60].PlayerName = Twitch Kp067
+PROP  $.PlayerData[60].PlayerNameCustomOverride = null
+PROP  $.PlayerData[60].PlayerNumber = null
+PROP  $.PlayerData[60].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[60].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[61] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[61].PlayerId = 4FF97E1D13C246639AA74A3CFB486187
+PROP  $.PlayerData[61].PlayerName = Matveyyyblyaavip
+PROP  $.PlayerData[61].PlayerNameCustomOverride = null
+PROP  $.PlayerData[61].PlayerNumber = null
+PROP  $.PlayerData[61].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[61].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[62] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[62].PlayerId = 1132505D9CD540BCA9925A0209BF596E
+PROP  $.PlayerData[62].PlayerName = kleо.
+PROP  $.PlayerData[62].PlayerNameCustomOverride = null
+PROP  $.PlayerData[62].PlayerNumber = null
+PROP  $.PlayerData[62].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[62].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[63] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[63].PlayerId = 58A8A12709A64A9791710823F91FBEBE
+PROP  $.PlayerData[63].PlayerName = htn stacyǃ
+PROP  $.PlayerData[63].PlayerNameCustomOverride = null
+PROP  $.PlayerData[63].PlayerNumber = null
+PROP  $.PlayerData[63].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[63].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[64] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[64].PlayerId = B3F34FCECCA04AC4A038E3B8D0B3CE81
+PROP  $.PlayerData[64].PlayerName = KingVukke
+PROP  $.PlayerData[64].PlayerNameCustomOverride = null
+PROP  $.PlayerData[64].PlayerNumber = null
+PROP  $.PlayerData[64].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[64].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[65] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[65].PlayerId = 1DFE91A445DF42B988C4D5198AA637A1
+PROP  $.PlayerData[65].PlayerName = r1debot
+PROP  $.PlayerData[65].PlayerNameCustomOverride = null
+PROP  $.PlayerData[65].PlayerNumber = null
+PROP  $.PlayerData[65].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[65].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[66] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[66].PlayerId = 5777DB4437AF4757B8D4E60BF861CFA5
+PROP  $.PlayerData[66].PlayerName = Stixç
+PROP  $.PlayerData[66].PlayerNameCustomOverride = null
+PROP  $.PlayerData[66].PlayerNumber = null
+PROP  $.PlayerData[66].DeathLocation = null
+PROP  $.PlayerData[66].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[67] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[67].PlayerId = 31A7FE21829D4B3F99675A4E9DBEA755
+PROP  $.PlayerData[67].PlayerName = 112Corey
+PROP  $.PlayerData[67].PlayerNameCustomOverride = null
+PROP  $.PlayerData[67].PlayerNumber = null
+PROP  $.PlayerData[67].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[67].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[68] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[68].PlayerId = 949A26FA251F4388A4123D9B77793FA0
+PROP  $.PlayerData[68].PlayerName = 1Z2o3l4i5X77
+PROP  $.PlayerData[68].PlayerNameCustomOverride = null
+PROP  $.PlayerData[68].PlayerNumber = null
+PROP  $.PlayerData[68].DeathLocation = null
+PROP  $.PlayerData[68].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[69] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[69].PlayerId = 8A2C06CB680C4DDA906D6FC6B4F9B7BF
+PROP  $.PlayerData[69].PlayerName = JannisMcQueenǃ
+PROP  $.PlayerData[69].PlayerNameCustomOverride = null
+PROP  $.PlayerData[69].PlayerNumber = null
+PROP  $.PlayerData[69].DeathLocation = null
+PROP  $.PlayerData[69].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[70] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[70].PlayerId = AE84FA42472F4FBFB31D56B70C746733
+PROP  $.PlayerData[70].PlayerName = 95xr
+PROP  $.PlayerData[70].PlayerNameCustomOverride = null
+PROP  $.PlayerData[70].PlayerNumber = null
+PROP  $.PlayerData[70].DeathLocation = null
+PROP  $.PlayerData[70].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[71] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[71].PlayerId = 9B9338708331467F977D4F24CDE8D0E1
+PROP  $.PlayerData[71].PlayerName = HAO DrakBot7
+PROP  $.PlayerData[71].PlayerNameCustomOverride = null
+PROP  $.PlayerData[71].PlayerNumber = null
+PROP  $.PlayerData[71].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[71].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[72] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[72].PlayerId = 8A8BF85BB99F4E6E885441ECBE97EA83
+PROP  $.PlayerData[72].PlayerName = tob1x ya ya
+PROP  $.PlayerData[72].PlayerNameCustomOverride = null
+PROP  $.PlayerData[72].PlayerNumber = null
+PROP  $.PlayerData[72].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[72].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[73] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[73].PlayerId = 6B94FA70D27D4F33B47511231F84FA1D
+PROP  $.PlayerData[73].PlayerName = creqs 17ǃ
+PROP  $.PlayerData[73].PlayerNameCustomOverride = null
+PROP  $.PlayerData[73].PlayerNumber = null
+PROP  $.PlayerData[73].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[73].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[74] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[74].PlayerId = 6DFB47BC61464BF3A3599415723B3F60
+PROP  $.PlayerData[74].PlayerName = ACTIVE Czajnik
+PROP  $.PlayerData[74].PlayerNameCustomOverride = null
+PROP  $.PlayerData[74].PlayerNumber = null
+PROP  $.PlayerData[74].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[74].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[75] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[75].PlayerId = 5B8BBA82227743808C590BDE10349E1D
+PROP  $.PlayerData[75].PlayerName = wooka Quixbotǃ
+PROP  $.PlayerData[75].PlayerNameCustomOverride = null
+PROP  $.PlayerData[75].PlayerNumber = null
+PROP  $.PlayerData[75].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[75].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[76] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[76].PlayerId = 574FDFC255554123A2F57E03C71AA8D1
+PROP  $.PlayerData[76].PlayerName = AhhTuNa
+PROP  $.PlayerData[76].PlayerNameCustomOverride = null
+PROP  $.PlayerData[76].PlayerNumber = null
+PROP  $.PlayerData[76].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[76].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[77] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[77].PlayerId = D62A48905E5843F5AD12876145EF7076
+PROP  $.PlayerData[77].PlayerName = HAO JojoClutch
+PROP  $.PlayerData[77].PlayerNameCustomOverride = null
+PROP  $.PlayerData[77].PlayerNumber = null
+PROP  $.PlayerData[77].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[77].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[78] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[78].PlayerId = F1014BD60C75468C87141E62F4B9F54D
+PROP  $.PlayerData[78].PlayerName = Malkova1x
+PROP  $.PlayerData[78].PlayerNameCustomOverride = null
+PROP  $.PlayerData[78].PlayerNumber = null
+PROP  $.PlayerData[78].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[78].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[79] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[79].PlayerId = AB843D3931494320B68F49A2A4E7C1C8
+PROP  $.PlayerData[79].PlayerName = Travi ち
+PROP  $.PlayerData[79].PlayerNameCustomOverride = null
+PROP  $.PlayerData[79].PlayerNumber = null
+PROP  $.PlayerData[79].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[79].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[80] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[80].PlayerId = B9C84F518A434150A38396F1579EEE7E
+PROP  $.PlayerData[80].PlayerName = Milki fvǃ
+PROP  $.PlayerData[80].PlayerNameCustomOverride = null
+PROP  $.PlayerData[80].PlayerNumber = null
+PROP  $.PlayerData[80].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[80].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[81] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[81].PlayerId = 6CEBD923883D4B60817DBC187467232A
+PROP  $.PlayerData[81].PlayerName = POTSY M4
+PROP  $.PlayerData[81].PlayerNameCustomOverride = null
+PROP  $.PlayerData[81].PlayerNumber = null
+PROP  $.PlayerData[81].DeathLocation = null
+PROP  $.PlayerData[81].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[82] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[82].PlayerId = DC61E607EDD4408A9B1C37C3855BB702
+PROP  $.PlayerData[82].PlayerName = SigamaFufuuKong
+PROP  $.PlayerData[82].PlayerNameCustomOverride = null
+PROP  $.PlayerData[82].PlayerNumber = null
+PROP  $.PlayerData[82].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[82].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[83] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[83].PlayerId = D874EEDEC3C3476B8DD4D6FF1DF888C6
+PROP  $.PlayerData[83].PlayerName = ws owlfvǃ
+PROP  $.PlayerData[83].PlayerNameCustomOverride = null
+PROP  $.PlayerData[83].PlayerNumber = null
+PROP  $.PlayerData[83].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[83].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[84] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[84].PlayerId = C0F725BDE1454361BB83AE6F6736E7FB
+PROP  $.PlayerData[84].PlayerName = اکانت فروش رفته
+PROP  $.PlayerData[84].PlayerNameCustomOverride = null
+PROP  $.PlayerData[84].PlayerNumber = null
+PROP  $.PlayerData[84].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[84].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[85] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[85].PlayerId = 5BD388454458435D880702F3AB52145C
+PROP  $.PlayerData[85].PlayerName = KYROH ʕᵒᴥᵒʔ
+PROP  $.PlayerData[85].PlayerNameCustomOverride = null
+PROP  $.PlayerData[85].PlayerNumber = null
+PROP  $.PlayerData[85].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[85].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[86] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[86].PlayerId = 16355AF068B54252A2494F466A029FC8
+PROP  $.PlayerData[86].PlayerName = 6ft 6 figures
+PROP  $.PlayerData[86].PlayerNameCustomOverride = null
+PROP  $.PlayerData[86].PlayerNumber = null
+PROP  $.PlayerData[86].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[86].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[87] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[87].PlayerId = BFB578592C00459FA4C99D8F1C6F2FD3
+PROP  $.PlayerData[87].PlayerName = Суdra
+PROP  $.PlayerData[87].PlayerNameCustomOverride = null
+PROP  $.PlayerData[87].PlayerNumber = null
+PROP  $.PlayerData[87].DeathLocation = null
+PROP  $.PlayerData[87].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[88] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[88].PlayerId = 14B25E08C9554F8A9D2149B9B364021D
+PROP  $.PlayerData[88].PlayerName = R2G Surgeǃ
+PROP  $.PlayerData[88].PlayerNameCustomOverride = null
+PROP  $.PlayerData[88].PlayerNumber = null
+PROP  $.PlayerData[88].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[88].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[89] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[89].PlayerId = 08971C81FE68482F908FC7C4820C86E7
+PROP  $.PlayerData[89].PlayerName = farmand willads7
+PROP  $.PlayerData[89].PlayerNameCustomOverride = null
+PROP  $.PlayerData[89].PlayerNumber = null
+PROP  $.PlayerData[89].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[89].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[90] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[90].PlayerId = FB38E59ED7D14C5992D4908CAE3588D8
+PROP  $.PlayerData[90].PlayerName = olix0o._
+PROP  $.PlayerData[90].PlayerNameCustomOverride = null
+PROP  $.PlayerData[90].PlayerNumber = null
+PROP  $.PlayerData[90].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[90].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[91] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[91].PlayerId = C97664E7DD2641A68BA4A1B4E45429E4
+PROP  $.PlayerData[91].PlayerName = Lupo 狼
+PROP  $.PlayerData[91].PlayerNameCustomOverride = null
+PROP  $.PlayerData[91].PlayerNumber = null
+PROP  $.PlayerData[91].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[91].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[92] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[92].PlayerId = E204A8FF71F54E2180733B4FF6276850
+PROP  $.PlayerData[92].PlayerName = dzelireyli1
+PROP  $.PlayerData[92].PlayerNameCustomOverride = null
+PROP  $.PlayerData[92].PlayerNumber = null
+PROP  $.PlayerData[92].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[92].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[93] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[93].PlayerId = 3B0A469A475B46779F609384492446BB
+PROP  $.PlayerData[93].PlayerName = w0lgun7ǃ
+PROP  $.PlayerData[93].PlayerNameCustomOverride = null
+PROP  $.PlayerData[93].PlayerNumber = null
+PROP  $.PlayerData[93].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[93].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[94] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[94].PlayerId = 132E71ABC059488D8983F5799FFD9831
+PROP  $.PlayerData[94].PlayerName = Patron Belgique
+PROP  $.PlayerData[94].PlayerNameCustomOverride = null
+PROP  $.PlayerData[94].PlayerNumber = null
+PROP  $.PlayerData[94].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[94].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[95] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[95].PlayerId = 38C6C9E10A9E46B7B8D33AE2D661F2A0
+PROP  $.PlayerData[95].PlayerName = Cheeky Yoshi
+PROP  $.PlayerData[95].PlayerNameCustomOverride = null
+PROP  $.PlayerData[95].PlayerNumber = null
+PROP  $.PlayerData[95].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[95].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[96] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[96].PlayerId = 20C3F506DC3445959A5CFE051EB74A36
+PROP  $.PlayerData[96].PlayerName = BafioliV
+PROP  $.PlayerData[96].PlayerNameCustomOverride = null
+PROP  $.PlayerData[96].PlayerNumber = null
+PROP  $.PlayerData[96].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[96].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[97] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[97].PlayerId = C944A312B9844B6FBF2C98D4FFB8BF45
+PROP  $.PlayerData[97].PlayerName = cx.yhyh
+PROP  $.PlayerData[97].PlayerNameCustomOverride = null
+PROP  $.PlayerData[97].PlayerNumber = null
+PROP  $.PlayerData[97].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[97].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[98] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[98].PlayerId = 3AF108A3F5FB44BE9C49201747D3326E
+PROP  $.PlayerData[98].PlayerName = Sl1ckz er backツ
+PROP  $.PlayerData[98].PlayerNameCustomOverride = null
+PROP  $.PlayerData[98].PlayerNumber = null
+PROP  $.PlayerData[98].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[98].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[99] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[99].PlayerId = 45F0A394E01148D3A1331B7007B2AFF0
+PROP  $.PlayerData[99].PlayerName = QRSSN1ZB
+PROP  $.PlayerData[99].PlayerNameCustomOverride = null
+PROP  $.PlayerData[99].PlayerNumber = null
+PROP  $.PlayerData[99].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[99].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[100] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[100].PlayerId = 663AE2FA0CD34A438A2A773B90229EB5
+PROP  $.PlayerData[100].PlayerName = Duoless Shin0bii
+PROP  $.PlayerData[100].PlayerNameCustomOverride = null
+PROP  $.PlayerData[100].PlayerNumber = null
+PROP  $.PlayerData[100].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[100].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[101] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[101].PlayerId = E6B85F11B640455B93A32C204DB81ECD
+PROP  $.PlayerData[101].PlayerName = kucuk Yarrack
+PROP  $.PlayerData[101].PlayerNameCustomOverride = null
+PROP  $.PlayerData[101].PlayerNumber = null
+PROP  $.PlayerData[101].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[101].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[102] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[102].PlayerId = EE4A0F653BB6400CBB474F3CFF1789B3
+PROP  $.PlayerData[102].PlayerName = vHabz -ω-
+PROP  $.PlayerData[102].PlayerNameCustomOverride = null
+PROP  $.PlayerData[102].PlayerNumber = null
+PROP  $.PlayerData[102].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[102].Locations = List`1 (IEnumerable, sampleCount~3)
+TYPE  $.PlayerData[103] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[103].PlayerId = null
+PROP  $.PlayerData[103].PlayerName = Henchfan
+PROP  $.PlayerData[103].PlayerNameCustomOverride = Henchfan
+PROP  $.PlayerData[103].PlayerNumber = null
+PROP  $.PlayerData[103].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[103].Locations = List`1 (IEnumerable, sampleCount~0)
+TYPE  $.PlayerData[104] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[104].PlayerId = null
+PROP  $.PlayerData[104].PlayerName = Henchfan
+PROP  $.PlayerData[104].PlayerNameCustomOverride = Henchfan
+PROP  $.PlayerData[104].PlayerNumber = null
+PROP  $.PlayerData[104].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[104].Locations = List`1 (IEnumerable, sampleCount~0)
+TYPE  $.PlayerData[105] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[105].PlayerId = null
+PROP  $.PlayerData[105].PlayerName = Henchfan
+PROP  $.PlayerData[105].PlayerNameCustomOverride = Henchfan
+PROP  $.PlayerData[105].PlayerNumber = null
+PROP  $.PlayerData[105].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[105].Locations = List`1 (IEnumerable, sampleCount~0)
+TYPE  $.PlayerData[106] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[106].PlayerId = null
+PROP  $.PlayerData[106].PlayerName = Henchfan
+PROP  $.PlayerData[106].PlayerNameCustomOverride = Henchfan
+PROP  $.PlayerData[106].PlayerNumber = null
+PROP  $.PlayerData[106].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[106].Locations = List`1 (IEnumerable, sampleCount~0)
+TYPE  $.PlayerData[107] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[107].PlayerId = null
+PROP  $.PlayerData[107].PlayerName = Henchfan
+PROP  $.PlayerData[107].PlayerNameCustomOverride = Henchfan
+PROP  $.PlayerData[107].PlayerNumber = null
+PROP  $.PlayerData[107].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[107].Locations = List`1 (IEnumerable, sampleCount~0)
+TYPE  $.PlayerData[108] :: FortniteReplayReader.Models.PlayerData
+PROP  $.PlayerData[108].PlayerId = null
+PROP  $.PlayerData[108].PlayerName = Henchfan
+PROP  $.PlayerData[108].PlayerNameCustomOverride = Henchfan
+PROP  $.PlayerData[108].PlayerNumber = null
+PROP  $.PlayerData[108].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.PlayerData[108].Locations = List`1 (IEnumerable, sampleCount~0)
+PROP  $.KillFeed[0].PlayerId = 270
+PROP  $.KillFeed[0].PlayerName = DE1969E2CCF645D38937A4E79C57190A
+PROP  $.KillFeed[0].PlayerIsBot = False
+PROP  $.KillFeed[0].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.KillFeed[1].PlayerId = 270
+PROP  $.KillFeed[1].PlayerName = DE1969E2CCF645D38937A4E79C57190A
+PROP  $.KillFeed[1].PlayerIsBot = False
+PROP  $.KillFeed[1].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.KillFeed[2].PlayerId = 256
+PROP  $.KillFeed[2].PlayerName = 217E8EC0247F44EE9EF429F4087E5587
+PROP  $.KillFeed[2].PlayerIsBot = False
+PROP  $.KillFeed[2].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.KillFeed[3].PlayerId = 321
+PROP  $.KillFeed[3].PlayerName = 1DFE91A445DF42B988C4D5198AA637A1
+PROP  $.KillFeed[3].PlayerIsBot = False
+PROP  $.KillFeed[3].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.KillFeed[4].PlayerId = 344
+PROP  $.KillFeed[4].PlayerName = 14B25E08C9554F8A9D2149B9B364021D
+PROP  $.KillFeed[4].PlayerIsBot = False
+PROP  $.KillFeed[4].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.KillFeed[5].PlayerId = 354
+PROP  $.KillFeed[5].PlayerName = 3AF108A3F5FB44BE9C49201747D3326E
+PROP  $.KillFeed[5].PlayerIsBot = False
+PROP  $.KillFeed[5].DeathLocation = Unreal.Core.Models.FVector
+PROP  $.KillFeed[6].PlayerId = 344
+PROP  $.KillFeed[6].PlayerName = 14B25E08C9554F8A9D2149B9B364021D
+PROP  $.KillFeed[6].PlayerIsBot = False
+PROP  $.KillFeed[6].DeathLocation = Unreal.Core.Models.FVector
