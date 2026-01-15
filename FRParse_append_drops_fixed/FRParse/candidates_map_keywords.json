@@ -1,0 +1,977 @@
+﻿[
+  {
+    "path": "$.MapData.SafeZones",
+    "type": "System.Collections.Generic.List\u00601[[FortniteReplayReader.Models.SafeZone, FortniteReplayReader, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "preview": "List\u00601 (IEnumerable, sampleCount~3)",
+    "value": [
+      {
+        "Radius": 185000,
+        "StartShrinkTime": 493.39752,
+        "FinishShrinkTime": 578.3975,
+        "LastRadius": 0,
+        "LastCenter": null,
+        "NextRadius": 95000,
+        "NextCenter": {
+          "X": -23731.25,
+          "Y": -4412.2,
+          "Z": 0,
+          "ScaleFactor": 100,
+          "Bits": 23
+        },
+        "NextNextRadius": 0,
+        "NextNextCenter": null
+      },
+      {
+        "Radius": 95000,
+        "StartShrinkTime": 638.4092,
+        "FinishShrinkTime": 728.4092,
+        "LastRadius": 0,
+        "LastCenter": null,
+        "NextRadius": 75000,
+        "NextCenter": {
+          "X": -38617.69,
+          "Y": -16835.78,
+          "Z": 0,
+          "ScaleFactor": 100,
+          "Bits": 23
+        },
+        "NextNextRadius": 0,
+        "NextNextCenter": null
+      },
+      {
+        "Radius": 75000,
+        "StartShrinkTime": 778.4245,
+        "FinishShrinkTime": 878.4245,
+        "LastRadius": 0,
+        "LastCenter": null,
+        "NextRadius": 52500,
+        "NextCenter": {
+          "X": -59974.95,
+          "Y": -15876.55,
+          "Z": 0,
+          "ScaleFactor": 100,
+          "Bits": 24
+        },
+        "NextNextRadius": 0,
+        "NextNextCenter": null
+      },
+      {
+        "Radius": 52500,
+        "StartShrinkTime": 948.4372,
+        "FinishShrinkTime": 1033.4373,
+        "LastRadius": 0,
+        "LastCenter": null,
+        "NextRadius": 32500,
+        "NextCenter": {
+          "X": -55625.95,
+          "Y": -31155.2,
+          "Z": 0,
+          "ScaleFactor": 100,
+          "Bits": 24
+        },
+        "NextNextRadius": 0,
+        "NextNextCenter": null
+      },
+      {
+        "Radius": 32500,
+        "StartShrinkTime": 1073.4651,
+        "FinishShrinkTime": 1143.4651,
+        "LastRadius": 0,
+        "LastCenter": null,
+        "NextRadius": 20000,
+        "NextCenter": {
+          "X": -58826.01,
+          "Y": -63497.27,
+          "Z": 0,
+          "ScaleFactor": 100,
+          "Bits": 24
+        },
+        "NextNextRadius": 0,
+        "NextNextCenter": null
+      },
+      {
+        "Radius": 20000,
+        "StartShrinkTime": 1183.4883,
+        "FinishShrinkTime": 1253.4883,
+        "LastRadius": 0,
+        "LastCenter": null,
+        "NextRadius": 10000,
+        "NextCenter": {
+          "X": -38917.63,
+          "Y": -65409.34,
+          "Z": 0,
+          "ScaleFactor": 100,
+          "Bits": 24
+        },
+        "NextNextRadius": 0,
+        "NextNextCenter": null
+      },
+      {
+        "Radius": 10000,
+        "StartShrinkTime": 1288.5143,
+        "FinishShrinkTime": 1348.5143,
+        "LastRadius": 0,
+        "LastCenter": null,
+        "NextRadius": 5000,
+        "NextCenter": {
+          "X": -44732.6,
+          "Y": -51582.34,
+          "Z": 0,
+          "ScaleFactor": 100,
+          "Bits": 24
+        },
+        "NextNextRadius": 0,
+        "NextNextCenter": null
+      },
+      {
+        "Radius": 5000,
+        "StartShrinkTime": 1368.5433,
+        "FinishShrinkTime": 1428.5433,
+        "LastRadius": 0,
+        "LastCenter": null,
+        "NextRadius": 2500,
+        "NextCenter": {
+          "X": -35259.91,
+          "Y": -44215.64,
+          "Z": 0,
+          "ScaleFactor": 100,
+          "Bits": 24
+        },
+        "NextNextRadius": 0,
+        "NextNextCenter": null
+      },
+      {
+        "Radius": 2488.0752,
+        "StartShrinkTime": 1428.5607,
+        "FinishShrinkTime": 1483.5607,
+        "LastRadius": 0,
+        "LastCenter": null,
+        "NextRadius": 1650,
+        "NextCenter": {
+          "X": -25397.52,
+          "Y": -42562.43,
+          "Z": 0,
+          "ScaleFactor": 100,
+          "Bits": 24
+        },
+        "NextNextRadius": 0,
+        "NextNextCenter": null
+      },
+      {
+        "Radius": 1642.2723,
+        "StartShrinkTime": 1483.5902,
+        "FinishShrinkTime": 1533.5902,
+        "LastRadius": 0,
+        "LastCenter": null,
+        "NextRadius": 1100,
+        "NextCenter": {
+          "X": -25680.89,
+          "Y": -49906.96,
+          "Z": 0,
+          "ScaleFactor": 100,
+          "Bits": 24
+        },
+        "NextNextRadius": 0,
+        "NextNextCenter": null
+      }
+    ]
+  },
+  {
+    "path": "$.PlayerData[0].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[1].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[3].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[5].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[7].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[9].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[10].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[12].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[13].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[20].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[22].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[23].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[24].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[25].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[26].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[27].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[28].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[29].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[31].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[33].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[34].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[35].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[36].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[38].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[39].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[42].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[43].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[45].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[48].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[49].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[50].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[52].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[53].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[54].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[56].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[60].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[61].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[63].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[66].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[67].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[70].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[71].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[73].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[74].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[78].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[81].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[84].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[85].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[90].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[94].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.PlayerData[95].HasThankedBusDriver",
+    "type": "System.Boolean",
+    "preview": "True",
+    "value": true
+  },
+  {
+    "path": "$.MapData.SafeZones.Capacity",
+    "type": "System.Int32",
+    "preview": "16",
+    "value": 16
+  },
+  {
+    "path": "$.MapData.SafeZones.Count",
+    "type": "System.Int32",
+    "preview": "10",
+    "value": 10
+  },
+  {
+    "path": "$.MapData.SafeZones[0].Radius",
+    "type": "System.Single",
+    "preview": "185000",
+    "value": 185000
+  },
+  {
+    "path": "$.MapData.SafeZones[0].StartShrinkTime",
+    "type": "System.Single",
+    "preview": "493.39752",
+    "value": 493.39752
+  },
+  {
+    "path": "$.MapData.SafeZones[0].FinishShrinkTime",
+    "type": "System.Single",
+    "preview": "578.3975",
+    "value": 578.3975
+  },
+  {
+    "path": "$.MapData.SafeZones[0].LastRadius",
+    "type": "System.Single",
+    "preview": "0",
+    "value": 0
+  },
+  {
+    "path": "$.MapData.SafeZones[0].NextRadius",
+    "type": "System.Single",
+    "preview": "95000",
+    "value": 95000
+  },
+  {
+    "path": "$.MapData.SafeZones[0].NextCenter",
+    "type": "Unreal.Core.Models.FVector",
+    "preview": "Unreal.Core.Models.FVector",
+    "value": {
+      "X": -23731.25,
+      "Y": -4412.2,
+      "Z": 0,
+      "ScaleFactor": 100,
+      "Bits": 23
+    }
+  },
+  {
+    "path": "$.MapData.SafeZones[0].NextNextRadius",
+    "type": "System.Single",
+    "preview": "0",
+    "value": 0
+  },
+  {
+    "path": "$.MapData.SafeZones[1].Radius",
+    "type": "System.Single",
+    "preview": "95000",
+    "value": 95000
+  },
+  {
+    "path": "$.MapData.SafeZones[1].StartShrinkTime",
+    "type": "System.Single",
+    "preview": "638.4092",
+    "value": 638.4092
+  },
+  {
+    "path": "$.MapData.SafeZones[1].FinishShrinkTime",
+    "type": "System.Single",
+    "preview": "728.4092",
+    "value": 728.4092
+  },
+  {
+    "path": "$.MapData.SafeZones[1].LastRadius",
+    "type": "System.Single",
+    "preview": "0",
+    "value": 0
+  },
+  {
+    "path": "$.MapData.SafeZones[1].NextRadius",
+    "type": "System.Single",
+    "preview": "75000",
+    "value": 75000
+  },
+  {
+    "path": "$.MapData.SafeZones[1].NextCenter",
+    "type": "Unreal.Core.Models.FVector",
+    "preview": "Unreal.Core.Models.FVector",
+    "value": {
+      "X": -38617.69,
+      "Y": -16835.78,
+      "Z": 0,
+      "ScaleFactor": 100,
+      "Bits": 23
+    }
+  },
+  {
+    "path": "$.MapData.SafeZones[1].NextNextRadius",
+    "type": "System.Single",
+    "preview": "0",
+    "value": 0
+  },
+  {
+    "path": "$.MapData.SafeZones[2].Radius",
+    "type": "System.Single",
+    "preview": "75000",
+    "value": 75000
+  },
+  {
+    "path": "$.MapData.SafeZones[2].StartShrinkTime",
+    "type": "System.Single",
+    "preview": "778.4245",
+    "value": 778.4245
+  },
+  {
+    "path": "$.MapData.SafeZones[2].FinishShrinkTime",
+    "type": "System.Single",
+    "preview": "878.4245",
+    "value": 878.4245
+  },
+  {
+    "path": "$.MapData.SafeZones[2].LastRadius",
+    "type": "System.Single",
+    "preview": "0",
+    "value": 0
+  },
+  {
+    "path": "$.MapData.SafeZones[2].NextRadius",
+    "type": "System.Single",
+    "preview": "52500",
+    "value": 52500
+  },
+  {
+    "path": "$.MapData.SafeZones[2].NextCenter",
+    "type": "Unreal.Core.Models.FVector",
+    "preview": "Unreal.Core.Models.FVector",
+    "value": {
+      "X": -59974.95,
+      "Y": -15876.55,
+      "Z": 0,
+      "ScaleFactor": 100,
+      "Bits": 24
+    }
+  },
+  {
+    "path": "$.MapData.SafeZones[2].NextNextRadius",
+    "type": "System.Single",
+    "preview": "0",
+    "value": 0
+  },
+  {
+    "path": "$.MapData.SafeZones[3].Radius",
+    "type": "System.Single",
+    "preview": "52500",
+    "value": 52500
+  },
+  {
+    "path": "$.MapData.SafeZones[3].StartShrinkTime",
+    "type": "System.Single",
+    "preview": "948.4372",
+    "value": 948.4372
+  },
+  {
+    "path": "$.MapData.SafeZones[3].FinishShrinkTime",
+    "type": "System.Single",
+    "preview": "1033.4373",
+    "value": 1033.4373
+  },
+  {
+    "path": "$.MapData.SafeZones[3].LastRadius",
+    "type": "System.Single",
+    "preview": "0",
+    "value": 0
+  },
+  {
+    "path": "$.MapData.SafeZones[3].NextRadius",
+    "type": "System.Single",
+    "preview": "32500",
+    "value": 32500
+  },
+  {
+    "path": "$.MapData.SafeZones[3].NextCenter",
+    "type": "Unreal.Core.Models.FVector",
+    "preview": "Unreal.Core.Models.FVector",
+    "value": {
+      "X": -55625.95,
+      "Y": -31155.2,
+      "Z": 0,
+      "ScaleFactor": 100,
+      "Bits": 24
+    }
+  },
+  {
+    "path": "$.MapData.SafeZones[3].NextNextRadius",
+    "type": "System.Single",
+    "preview": "0",
+    "value": 0
+  },
+  {
+    "path": "$.MapData.SafeZones[4].Radius",
+    "type": "System.Single",
+    "preview": "32500",
+    "value": 32500
+  },
+  {
+    "path": "$.MapData.SafeZones[4].StartShrinkTime",
+    "type": "System.Single",
+    "preview": "1073.4651",
+    "value": 1073.4651
+  },
+  {
+    "path": "$.MapData.SafeZones[4].FinishShrinkTime",
+    "type": "System.Single",
+    "preview": "1143.4651",
+    "value": 1143.4651
+  },
+  {
+    "path": "$.MapData.SafeZones[4].LastRadius",
+    "type": "System.Single",
+    "preview": "0",
+    "value": 0
+  },
+  {
+    "path": "$.MapData.SafeZones[4].NextRadius",
+    "type": "System.Single",
+    "preview": "20000",
+    "value": 20000
+  },
+  {
+    "path": "$.MapData.SafeZones[4].NextCenter",
+    "type": "Unreal.Core.Models.FVector",
+    "preview": "Unreal.Core.Models.FVector",
+    "value": {
+      "X": -58826.01,
+      "Y": -63497.27,
+      "Z": 0,
+      "ScaleFactor": 100,
+      "Bits": 24
+    }
+  },
+  {
+    "path": "$.MapData.SafeZones[4].NextNextRadius",
+    "type": "System.Single",
+    "preview": "0",
+    "value": 0
+  },
+  {
+    "path": "$.MapData.SafeZones[5].Radius",
+    "type": "System.Single",
+    "preview": "20000",
+    "value": 20000
+  },
+  {
+    "path": "$.MapData.SafeZones[5].StartShrinkTime",
+    "type": "System.Single",
+    "preview": "1183.4883",
+    "value": 1183.4883
+  },
+  {
+    "path": "$.MapData.SafeZones[5].FinishShrinkTime",
+    "type": "System.Single",
+    "preview": "1253.4883",
+    "value": 1253.4883
+  },
+  {
+    "path": "$.MapData.SafeZones[5].LastRadius",
+    "type": "System.Single",
+    "preview": "0",
+    "value": 0
+  },
+  {
+    "path": "$.MapData.SafeZones[5].NextRadius",
+    "type": "System.Single",
+    "preview": "10000",
+    "value": 10000
+  },
+  {
+    "path": "$.MapData.SafeZones[5].NextCenter",
+    "type": "Unreal.Core.Models.FVector",
+    "preview": "Unreal.Core.Models.FVector",
+    "value": {
+      "X": -38917.63,
+      "Y": -65409.34,
+      "Z": 0,
+      "ScaleFactor": 100,
+      "Bits": 24
+    }
+  },
+  {
+    "path": "$.MapData.SafeZones[5].NextNextRadius",
+    "type": "System.Single",
+    "preview": "0",
+    "value": 0
+  },
+  {
+    "path": "$.MapData.SafeZones[6].Radius",
+    "type": "System.Single",
+    "preview": "10000",
+    "value": 10000
+  },
+  {
+    "path": "$.MapData.SafeZones[6].StartShrinkTime",
+    "type": "System.Single",
+    "preview": "1288.5143",
+    "value": 1288.5143
+  },
+  {
+    "path": "$.MapData.SafeZones[6].FinishShrinkTime",
+    "type": "System.Single",
+    "preview": "1348.5143",
+    "value": 1348.5143
+  },
+  {
+    "path": "$.MapData.SafeZones[6].LastRadius",
+    "type": "System.Single",
+    "preview": "0",
+    "value": 0
+  },
+  {
+    "path": "$.MapData.SafeZones[6].NextRadius",
+    "type": "System.Single",
+    "preview": "5000",
+    "value": 5000
+  },
+  {
+    "path": "$.MapData.SafeZones[6].NextCenter",
+    "type": "Unreal.Core.Models.FVector",
+    "preview": "Unreal.Core.Models.FVector",
+    "value": {
+      "X": -44732.6,
+      "Y": -51582.34,
+      "Z": 0,
+      "ScaleFactor": 100,
+      "Bits": 24
+    }
+  },
+  {
+    "path": "$.MapData.SafeZones[6].NextNextRadius",
+    "type": "System.Single",
+    "preview": "0",
+    "value": 0
+  },
+  {
+    "path": "$.MapData.SafeZones[7].Radius",
+    "type": "System.Single",
+    "preview": "5000",
+    "value": 5000
+  },
+  {
+    "path": "$.MapData.SafeZones[7].StartShrinkTime",
+    "type": "System.Single",
+    "preview": "1368.5433",
+    "value": 1368.5433
+  },
+  {
+    "path": "$.MapData.SafeZones[7].FinishShrinkTime",
+    "type": "System.Single",
+    "preview": "1428.5433",
+    "value": 1428.5433
+  },
+  {
+    "path": "$.MapData.SafeZones[7].LastRadius",
+    "type": "System.Single",
+    "preview": "0",
+    "value": 0
+  },
+  {
+    "path": "$.MapData.SafeZones[7].NextRadius",
+    "type": "System.Single",
+    "preview": "2500",
+    "value": 2500
+  },
+  {
+    "path": "$.MapData.SafeZones[7].NextCenter",
+    "type": "Unreal.Core.Models.FVector",
+    "preview": "Unreal.Core.Models.FVector",
+    "value": {
+      "X": -35259.91,
+      "Y": -44215.64,
+      "Z": 0,
+      "ScaleFactor": 100,
+      "Bits": 24
+    }
+  },
+  {
+    "path": "$.MapData.SafeZones[7].NextNextRadius",
+    "type": "System.Single",
+    "preview": "0",
+    "value": 0
+  },
+  {
+    "path": "$.MapData.SafeZones[8].Radius",
+    "type": "System.Single",
+    "preview": "2488.0752",
+    "value": 2488.0752
+  },
+  {
+    "path": "$.MapData.SafeZones[8].StartShrinkTime",
+    "type": "System.Single",
+    "preview": "1428.5607",
+    "value": 1428.5607
+  },
+  {
+    "path": "$.MapData.SafeZones[8].FinishShrinkTime",
+    "type": "System.Single",
+    "preview": "1483.5607",
+    "value": 1483.5607
+  },
+  {
+    "path": "$.MapData.SafeZones[8].LastRadius",
+    "type": "System.Single",
+    "preview": "0",
+    "value": 0
+  },
+  {
+    "path": "$.MapData.SafeZones[8].NextRadius",
+    "type": "System.Single",
+    "preview": "1650",
+    "value": 1650
+  },
+  {
+    "path": "$.MapData.SafeZones[8].NextCenter",
+    "type": "Unreal.Core.Models.FVector",
+    "preview": "Unreal.Core.Models.FVector",
+    "value": {
+      "X": -25397.52,
+      "Y": -42562.43,
+      "Z": 0,
+      "ScaleFactor": 100,
+      "Bits": 24
+    }
+  },
+  {
+    "path": "$.MapData.SafeZones[8].NextNextRadius",
+    "type": "System.Single",
+    "preview": "0",
+    "value": 0
+  },
+  {
+    "path": "$.MapData.SafeZones[9].Radius",
+    "type": "System.Single",
+    "preview": "1642.2723",
+    "value": 1642.2723
+  },
+  {
+    "path": "$.MapData.SafeZones[9].StartShrinkTime",
+    "type": "System.Single",
+    "preview": "1483.5902",
+    "value": 1483.5902
+  },
+  {
+    "path": "$.MapData.SafeZones[9].FinishShrinkTime",
+    "type": "System.Single",
+    "preview": "1533.5902",
+    "value": 1533.5902
+  },
+  {
+    "path": "$.MapData.SafeZones[9].LastRadius",
+    "type": "System.Single",
+    "preview": "0",
+    "value": 0
+  },
+  {
+    "path": "$.MapData.SafeZones[9].NextRadius",
+    "type": "System.Single",
+    "preview": "1100",
+    "value": 1100
+  },
+  {
+    "path": "$.MapData.SafeZones[9].NextCenter",
+    "type": "Unreal.Core.Models.FVector",
+    "preview": "Unreal.Core.Models.FVector",
+    "value": {
+      "X": -25680.89,
+      "Y": -49906.96,
+      "Z": 0,
+      "ScaleFactor": 100,
+      "Bits": 24
+    }
+  },
+  {
+    "path": "$.MapData.SafeZones[9].NextNextRadius",
+    "type": "System.Single",
+    "preview": "0",
+    "value": 0
+  }
+]

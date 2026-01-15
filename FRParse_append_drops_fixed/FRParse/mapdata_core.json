@@ -1,0 +1,367 @@
+﻿{
+  "$.MapData": {
+    "BattleBusFlightPaths": null,
+    "SafeZones": [
+      {
+        "Radius": 185000,
+        "StartShrinkTime": 493.39752,
+        "FinishShrinkTime": 578.3975,
+        "LastRadius": 0,
+        "LastCenter": null,
+        "NextRadius": 95000,
+        "NextCenter": {
+          "X": -23731.25,
+          "Y": -4412.2,
+          "Z": 0,
+          "ScaleFactor": 100,
+          "Bits": 23
+        },
+        "NextNextRadius": 0,
+        "NextNextCenter": null
+      },
+      {
+        "Radius": 95000,
+        "StartShrinkTime": 638.4092,
+        "FinishShrinkTime": 728.4092,
+        "LastRadius": 0,
+        "LastCenter": null,
+        "NextRadius": 75000,
+        "NextCenter": {
+          "X": -38617.69,
+          "Y": -16835.78,
+          "Z": 0,
+          "ScaleFactor": 100,
+          "Bits": 23
+        },
+        "NextNextRadius": 0,
+        "NextNextCenter": null
+      },
+      {
+        "Radius": 75000,
+        "StartShrinkTime": 778.4245,
+        "FinishShrinkTime": 878.4245,
+        "LastRadius": 0,
+        "LastCenter": null,
+        "NextRadius": 52500,
+        "NextCenter": {
+          "X": -59974.95,
+          "Y": -15876.55,
+          "Z": 0,
+          "ScaleFactor": 100,
+          "Bits": 24
+        },
+        "NextNextRadius": 0,
+        "NextNextCenter": null
+      },
+      {
+        "Radius": 52500,
+        "StartShrinkTime": 948.4372,
+        "FinishShrinkTime": 1033.4373,
+        "LastRadius": 0,
+        "LastCenter": null,
+        "NextRadius": 32500,
+        "NextCenter": {
+          "X": -55625.95,
+          "Y": -31155.2,
+          "Z": 0,
+          "ScaleFactor": 100,
+          "Bits": 24
+        },
+        "NextNextRadius": 0,
+        "NextNextCenter": null
+      },
+      {
+        "Radius": 32500,
+        "StartShrinkTime": 1073.4651,
+        "FinishShrinkTime": 1143.4651,
+        "LastRadius": 0,
+        "LastCenter": null,
+        "NextRadius": 20000,
+        "NextCenter": {
+          "X": -58826.01,
+          "Y": -63497.27,
+          "Z": 0,
+          "ScaleFactor": 100,
+          "Bits": 24
+        },
+        "NextNextRadius": 0,
+        "NextNextCenter": null
+      },
+      {
+        "Radius": 20000,
+        "StartShrinkTime": 1183.4883,
+        "FinishShrinkTime": 1253.4883,
+        "LastRadius": 0,
+        "LastCenter": null,
+        "NextRadius": 10000,
+        "NextCenter": {
+          "X": -38917.63,
+          "Y": -65409.34,
+          "Z": 0,
+          "ScaleFactor": 100,
+          "Bits": 24
+        },
+        "NextNextRadius": 0,
+        "NextNextCenter": null
+      },
+      {
+        "Radius": 10000,
+        "StartShrinkTime": 1288.5143,
+        "FinishShrinkTime": 1348.5143,
+        "LastRadius": 0,
+        "LastCenter": null,
+        "NextRadius": 5000,
+        "NextCenter": {
+          "X": -44732.6,
+          "Y": -51582.34,
+          "Z": 0,
+          "ScaleFactor": 100,
+          "Bits": 24
+        },
+        "NextNextRadius": 0,
+        "NextNextCenter": null
+      },
+      {
+        "Radius": 5000,
+        "StartShrinkTime": 1368.5433,
+        "FinishShrinkTime": 1428.5433,
+        "LastRadius": 0,
+        "LastCenter": null,
+        "NextRadius": 2500,
+        "NextCenter": {
+          "X": -35259.91,
+          "Y": -44215.64,
+          "Z": 0,
+          "ScaleFactor": 100,
+          "Bits": 24
+        },
+        "NextNextRadius": 0,
+        "NextNextCenter": null
+      },
+      {
+        "Radius": 2488.0752,
+        "StartShrinkTime": 1428.5607,
+        "FinishShrinkTime": 1483.5607,
+        "LastRadius": 0,
+        "LastCenter": null,
+        "NextRadius": 1650,
+        "NextCenter": {
+          "X": -25397.52,
+          "Y": -42562.43,
+          "Z": 0,
+          "ScaleFactor": 100,
+          "Bits": 24
+        },
+        "NextNextRadius": 0,
+        "NextNextCenter": null
+      },
+      {
+        "Radius": 1642.2723,
+        "StartShrinkTime": 1483.5902,
+        "FinishShrinkTime": 1533.5902,
+        "LastRadius": 0,
+        "LastCenter": null,
+        "NextRadius": 1100,
+        "NextCenter": {
+          "X": -25680.89,
+          "Y": -49906.96,
+          "Z": 0,
+          "ScaleFactor": 100,
+          "Bits": 24
+        },
+        "NextNextRadius": 0,
+        "NextNextCenter": null
+      }
+    ],
+    "Llamas": [],
+    "SupplyDrops": [],
+    "RebootVans": [],
+    "WorldGridStart": null,
+    "WorldGridEnd": null,
+    "WorldGridSpacing": null,
+    "GridCountX": null,
+    "GridCountY": null,
+    "WorldGridTotalSize": null
+  },
+  "$.GameData.AircraftStartTime": null,
+  "$.GameData.SafeZonesStartTime": null,
+  "$.MapData.BattleBusFlightPaths": null,
+  "$.MapData.SafeZones": [
+    {
+      "Radius": 185000,
+      "StartShrinkTime": 493.39752,
+      "FinishShrinkTime": 578.3975,
+      "LastRadius": 0,
+      "LastCenter": null,
+      "NextRadius": 95000,
+      "NextCenter": {
+        "X": -23731.25,
+        "Y": -4412.2,
+        "Z": 0,
+        "ScaleFactor": 100,
+        "Bits": 23
+      },
+      "NextNextRadius": 0,
+      "NextNextCenter": null
+    },
+    {
+      "Radius": 95000,
+      "StartShrinkTime": 638.4092,
+      "FinishShrinkTime": 728.4092,
+      "LastRadius": 0,
+      "LastCenter": null,
+      "NextRadius": 75000,
+      "NextCenter": {
+        "X": -38617.69,
+        "Y": -16835.78,
+        "Z": 0,
+        "ScaleFactor": 100,
+        "Bits": 23
+      },
+      "NextNextRadius": 0,
+      "NextNextCenter": null
+    },
+    {
+      "Radius": 75000,
+      "StartShrinkTime": 778.4245,
+      "FinishShrinkTime": 878.4245,
+      "LastRadius": 0,
+      "LastCenter": null,
+      "NextRadius": 52500,
+      "NextCenter": {
+        "X": -59974.95,
+        "Y": -15876.55,
+        "Z": 0,
+        "ScaleFactor": 100,
+        "Bits": 24
+      },
+      "NextNextRadius": 0,
+      "NextNextCenter": null
+    },
+    {
+      "Radius": 52500,
+      "StartShrinkTime": 948.4372,
+      "FinishShrinkTime": 1033.4373,
+      "LastRadius": 0,
+      "LastCenter": null,
+      "NextRadius": 32500,
+      "NextCenter": {
+        "X": -55625.95,
+        "Y": -31155.2,
+        "Z": 0,
+        "ScaleFactor": 100,
+        "Bits": 24
+      },
+      "NextNextRadius": 0,
+      "NextNextCenter": null
+    },
+    {
+      "Radius": 32500,
+      "StartShrinkTime": 1073.4651,
+      "FinishShrinkTime": 1143.4651,
+      "LastRadius": 0,
+      "LastCenter": null,
+      "NextRadius": 20000,
+      "NextCenter": {
+        "X": -58826.01,
+        "Y": -63497.27,
+        "Z": 0,
+        "ScaleFactor": 100,
+        "Bits": 24
+      },
+      "NextNextRadius": 0,
+      "NextNextCenter": null
+    },
+    {
+      "Radius": 20000,
+      "StartShrinkTime": 1183.4883,
+      "FinishShrinkTime": 1253.4883,
+      "LastRadius": 0,
+      "LastCenter": null,
+      "NextRadius": 10000,
+      "NextCenter": {
+        "X": -38917.63,
+        "Y": -65409.34,
+        "Z": 0,
+        "ScaleFactor": 100,
+        "Bits": 24
+      },
+      "NextNextRadius": 0,
+      "NextNextCenter": null
+    },
+    {
+      "Radius": 10000,
+      "StartShrinkTime": 1288.5143,
+      "FinishShrinkTime": 1348.5143,
+      "LastRadius": 0,
+      "LastCenter": null,
+      "NextRadius": 5000,
+      "NextCenter": {
+        "X": -44732.6,
+        "Y": -51582.34,
+        "Z": 0,
+        "ScaleFactor": 100,
+        "Bits": 24
+      },
+      "NextNextRadius": 0,
+      "NextNextCenter": null
+    },
+    {
+      "Radius": 5000,
+      "StartShrinkTime": 1368.5433,
+      "FinishShrinkTime": 1428.5433,
+      "LastRadius": 0,
+      "LastCenter": null,
+      "NextRadius": 2500,
+      "NextCenter": {
+        "X": -35259.91,
+        "Y": -44215.64,
+        "Z": 0,
+        "ScaleFactor": 100,
+        "Bits": 24
+      },
+      "NextNextRadius": 0,
+      "NextNextCenter": null
+    },
+    {
+      "Radius": 2488.0752,
+      "StartShrinkTime": 1428.5607,
+      "FinishShrinkTime": 1483.5607,
+      "LastRadius": 0,
+      "LastCenter": null,
+      "NextRadius": 1650,
+      "NextCenter": {
+        "X": -25397.52,
+        "Y": -42562.43,
+        "Z": 0,
+        "ScaleFactor": 100,
+        "Bits": 24
+      },
+      "NextNextRadius": 0,
+      "NextNextCenter": null
+    },
+    {
+      "Radius": 1642.2723,
+      "StartShrinkTime": 1483.5902,
+      "FinishShrinkTime": 1533.5902,
+      "LastRadius": 0,
+      "LastCenter": null,
+      "NextRadius": 1100,
+      "NextCenter": {
+        "X": -25680.89,
+        "Y": -49906.96,
+        "Z": 0,
+        "ScaleFactor": 100,
+        "Bits": 24
+      },
+      "NextNextRadius": 0,
+      "NextNextCenter": null
+    }
+  ],
+  "$.MapData.WorldGridStart": null,
+  "$.MapData.WorldGridEnd": null,
+  "$.MapData.WorldGridSpacing": null,
+  "$.MapData.GridCountX": null,
+  "$.MapData.GridCountY": null,
+  "$.MapData.WorldGridTotalSize": null
+}
