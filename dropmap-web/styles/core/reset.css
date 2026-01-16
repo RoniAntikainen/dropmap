@@ -1,0 +1,155 @@
+/* core/reset.css
+   Modern, safe reset for apps & marketing sites.
+   - Predictable box sizing
+   - Better text rendering
+   - Sensible defaults for media, forms, tables
+*/
+
+/* 1) Box sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* 2) Remove default margin */
+html,
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+figure,
+blockquote,
+dl,
+dd {
+  margin: 0;
+}
+
+/* 3) Core root defaults */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  line-height: 1.5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 4) Body defaults */
+body {
+  min-height: 100vh;
+}
+
+/* 5) Lists: remove padding/margin (you’ll style explicitly) */
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+}
+
+/* If you want list markers sometimes, use in base.css:
+   ul[role="list"], ol[role="list"] { list-style: none; }
+*/
+li {
+  margin: 0;
+}
+
+/* 6) Media: make responsive by default */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* Avoid images stretching in flex/grid */
+img,
+video {
+  height: auto;
+}
+
+/* 7) Typography helpers */
+b,
+strong {
+  font-weight: bolder;
+}
+
+/* 8) Links: keep underline by default (better UX); style in components/links.css */
+a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: from-font;
+  text-underline-offset: 0.15em;
+}
+
+/* 9) Forms: inherit fonts and remove weird defaults */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+}
+
+button,
+select {
+  text-transform: none;
+}
+
+/* Remove default button styles without breaking accessibility */
+button {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+/* Make textarea resizing reasonable (you can override per component) */
+textarea {
+  resize: vertical;
+}
+
+/* 10) Tables: sane defaults */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* 11) Horizontal rules */
+hr {
+  height: 0;
+  color: inherit;
+  border: 0;
+  border-top: 1px solid currentColor;
+  opacity: 0.15;
+}
+
+/* 12) Prevent hidden overflow on code blocks */
+pre {
+  overflow: auto;
+}
+
+/* 13) Improve focus in Safari/Chromium for programmatic focus */
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* 14) Respect reduced motion (fine-tune in core/accessibility.css if you want more) */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

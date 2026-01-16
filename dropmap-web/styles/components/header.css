@@ -1,0 +1,297 @@
+/* =====================================================
+   HEADER (site-wide)
+   ===================================================== */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-header, 100);
+
+  background-color: var(--color-bg-header);
+
+  backdrop-filter:
+    blur(var(--blur-md))
+    saturate(var(--saturation-boost));
+
+  transition:
+    backdrop-filter var(--duration-normal) var(--easing-standard),
+    background-color var(--duration-normal) var(--easing-standard);
+}
+
+/* Sisäinen layout – container-luokka lisätään JSX:ssä */
+.site-header__inner {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+
+  min-height: var(--header-height);
+  gap: var(--space-md);
+
+  padding-block: var(--space-sm);
+}
+
+/* =====================================================
+   LEFT / CENTER / RIGHT
+   ===================================================== */
+
+.site-header__left {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.site-header__center {
+  display: flex;
+  justify-content: center;
+}
+
+.site-header__right {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+/* =====================================================
+   BRAND
+   ===================================================== */
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+
+  text-decoration: none;
+  color: var(--color-text-primary);
+}
+
+.brand__mark {
+  display: inline-flex;
+  width: 2.25rem;
+  height: 2.25rem;
+}
+
+.brand__logo {
+  width: 100%;
+  height: 100%;
+}
+
+.brand__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.brand__name {
+  font-weight: 600;
+  font-size: var(--text-md);
+}
+
+.brand__tagline {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+/* =====================================================
+   NAVIGATION — modern pill + active indicator
+   ===================================================== */
+
+.site-nav {
+  display: flex;
+  justify-content: center;
+}
+
+/* taustapaneeli naville (subtle glass) */
+.site-nav__list {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2xs);
+
+  list-style: none;
+  margin: 0;
+  padding: var(--space-2xs);
+
+  border-radius: var(--radius-xl);
+  background: var(--color-nav-bg);
+  box-shadow: var(--shadow-nav);
+  border: 1px solid var(--color-border-subtle);
+}
+
+.site-nav__item {
+  position: relative;
+}
+
+.site-nav__link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  height: 2.25rem;
+  padding-inline: var(--space-md);
+
+  border-radius: calc(var(--radius-xl) - 2px);
+
+  text-decoration: none;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+
+  color: var(--color-text-muted);
+
+  transition:
+    background-color var(--duration-fast) var(--easing-standard),
+    color var(--duration-fast) var(--easing-standard),
+    transform var(--duration-fast) var(--easing-standard);
+}
+
+/* hover: kevyt “lift” + highlight */
+.site-nav__link:hover {
+  color: var(--color-text-primary);
+  background: var(--color-nav-hover);
+  transform: translateY(-1px);
+}
+
+/* focus: selkeä, moderni */
+.site-nav__link:focus-visible {
+  outline: 0;
+  box-shadow: 0 0 0 3px var(--color-focus-ring);
+}
+
+/* active: selkeä pill + pieni sisäinen kiilto */
+.site-nav__link.is-active {
+  color: var(--color-text-primary);
+  background: var(--color-nav-active);
+  box-shadow: var(--shadow-nav-active);
+}
+
+/* active indikaattori: ohut “glow underline” */
+.site-nav__link.is-active::after {
+  content: "";
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 6px;
+  height: 2px;
+  border-radius: 999px;
+  background: var(--color-accent);
+  opacity: 0.85;
+}
+
+
+/* =====================================================
+   SEARCH
+   ===================================================== */
+
+.header-search {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-lg);
+
+  background-color: var(--color-bg-surface);
+}
+
+.header-search__icon {
+  width: 1rem;
+  height: 1rem;
+  color: var(--color-text-muted);
+}
+
+.header-search__input {
+  border: 0;
+  outline: none;
+  background: transparent;
+
+  font-size: var(--text-sm);
+  color: var(--color-text-primary);
+
+  width: 10rem;
+}
+
+.header-search__kbd {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+/* =====================================================
+   AUTH / USER
+   ===================================================== */
+
+.header-auth {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.user-bubble {
+  position: relative;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  border: 0;
+  background: transparent;
+  padding: 0;
+
+  display: grid;
+  place-items: center;
+}
+
+.user-bubble__ring {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: 0 0 0 2px var(--color-accent);
+}
+
+.user-bubble__avatar {
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 50%;
+  background-color: var(--color-bg-surface);
+
+  display: grid;
+  place-items: center;
+}
+
+.user-bubble__icon {
+  width: 1rem;
+  height: 1rem;
+  color: var(--color-text-primary);
+}
+
+/* =====================================================
+   ICON BUTTON (mobile menu)
+   ===================================================== */
+
+.icon-btn {
+  border: 0;
+  background: transparent;
+  padding: var(--space-xs);
+  border-radius: var(--radius-md);
+
+  display: grid;
+  place-items: center;
+}
+
+.icon-btn__icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: var(--color-text-primary);
+}
+
+/* =====================================================
+   DIVIDER / GLOW
+   ===================================================== */
+
+.site-header__divider {
+  height: 1px;
+  background:
+    linear-gradient(
+      to right,
+      transparent,
+      var(--color-border-subtle),
+      transparent
+    );
+}

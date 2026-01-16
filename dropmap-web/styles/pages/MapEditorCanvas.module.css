@@ -1,0 +1,250 @@
+.shell {
+  /* layout */
+  --shell-sidebar-width: 22.5rem; /* 360px */
+
+  display: grid;
+  grid-template-columns: var(--shell-sidebar-width) 1fr;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+
+  background: var(--color-bg-page);
+  color: var(--color-text-primary);
+}
+
+.sidebar {
+  border-right: 1px solid var(--color-border-subtle);
+
+  /* “glass” hyödyntää olemassa olevia tokeneita */
+  background: var(--color-bg-surface);
+  backdrop-filter: blur(var(--blur-md)) saturate(var(--saturation-boost));
+
+  padding: var(--space-md);
+  overflow: auto;
+}
+
+.sidebarHeader {
+  display: grid;
+  gap: calc(var(--space-sm) + var(--space-xs)); /* 12px */
+
+  padding-bottom: calc(var(--space-md) - var(--space-2xs)); /* 14px */
+  border-bottom: 1px solid var(--color-border-subtle);
+  margin-bottom: calc(var(--space-md) - var(--space-2xs)); /* 14px */
+}
+
+.title {
+  font-size: var(--text-md); /* 18px */
+  line-height: var(--line-tight);
+  margin: 0;
+  letter-spacing: 0.2px;
+}
+
+.subtitle {
+  margin: calc(var(--space-sm) - var(--space-2xs)) 0 0 0; /* 6px */
+  font-size: var(--text-xs); /* 12px */
+  line-height: 1.35;
+  color: var(--color-text-muted);
+}
+
+.kpi {
+  display: grid;
+  gap: var(--space-xs);
+  padding: calc(var(--space-sm) + var(--space-xs)); /* 12px */
+  border-radius: var(--radius-md);
+
+  background: color-mix(in srgb, var(--color-text-primary) 6%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-border-subtle) 70%, transparent);
+}
+
+.kpiLabel {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+.kpiValue {
+  font-size: var(--text-md);
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.kpiInline {
+  margin-top: calc(var(--space-sm) + var(--space-2xs)); /* 10px */
+  display: grid;
+  gap: calc(var(--space-xs) + var(--space-2xs)); /* 6px */
+  padding: calc(var(--space-sm) + var(--space-xs)); /* 12px */
+  border-radius: var(--radius-md);
+
+  background: color-mix(in srgb, var(--color-text-primary) 5%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-border-subtle) 70%, transparent);
+}
+
+.kpiFine {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+.group {
+  margin-top: calc(var(--space-md) - var(--space-2xs)); /* 14px */
+  padding: calc(var(--space-sm) + var(--space-xs)); /* 12px */
+  border-radius: var(--radius-lg);
+
+  background: color-mix(in srgb, var(--color-text-primary) 4%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-border-subtle) 55%, transparent);
+
+  display: grid;
+  gap: calc(var(--space-xs) + var(--space-2xs)); /* 6px -> korvaa “10px”-fiilistä tiukemmalla gridillä */
+}
+
+.groupTitle {
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--color-text-muted);
+}
+
+.row {
+  display: flex;
+  gap: calc(var(--space-sm) + var(--space-2xs)); /* 10px */
+  align-items: center;
+}
+
+.rowWrap {
+  display: flex;
+  gap: calc(var(--space-sm) + var(--space-2xs)); /* 10px */
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.field {
+  display: grid;
+  gap: calc(var(--space-xs) + var(--space-2xs)); /* 6px */
+}
+
+.label {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+/* controls */
+.input,
+.select {
+  height: 2.375rem; /* 38px */
+  border-radius: var(--radius-sm);
+  padding: 0 calc(var(--space-sm) + var(--space-2xs)); /* 10px */
+
+  background: color-mix(in srgb, var(--color-bg-page) 70%, #000 30%);
+  border: 1px solid color-mix(in srgb, var(--color-border-subtle) 85%, transparent);
+
+  color: var(--color-text-primary);
+  outline: none;
+}
+
+.input:focus,
+.select:focus {
+  border-color: color-mix(in srgb, var(--color-focus-ring) 70%, transparent);
+}
+
+.check {
+  display: flex;
+  gap: calc(var(--space-sm) + var(--space-2xs)); /* 10px */
+  align-items: center;
+
+  font-size: var(--text-sm);
+  color: color-mix(in srgb, var(--color-text-primary) 90%, transparent);
+}
+
+/* buttons */
+.btn,
+.btnSecondary,
+.btnToggle {
+  height: 2.375rem; /* 38px */
+  border-radius: var(--radius-sm);
+  padding: 0 calc(var(--space-sm) + var(--space-xs)); /* 12px */
+
+  border: 1px solid color-mix(in srgb, var(--color-border-subtle) 90%, transparent);
+  background: color-mix(in srgb, var(--color-text-primary) 6%, transparent);
+  color: var(--color-text-primary);
+
+  cursor: pointer;
+  transition:
+    transform var(--duration-fast) var(--easing-standard),
+    background var(--duration-fast) var(--easing-standard),
+    border-color var(--duration-fast) var(--easing-standard),
+    opacity var(--duration-fast) var(--easing-standard);
+}
+
+.btn:hover,
+.btnSecondary:hover,
+.btnToggle:hover {
+  background: color-mix(in srgb, var(--color-text-primary) 10%, transparent);
+  border-color: color-mix(in srgb, var(--color-border-subtle) 100%, transparent);
+}
+
+.btn:active,
+.btnSecondary:active,
+.btnToggle:active {
+  transform: translateY(1px);
+}
+
+.btn:disabled,
+.btnSecondary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btnSecondary {
+  background: color-mix(in srgb, var(--color-bg-page) 70%, #000 30%);
+}
+
+.btnToggle[aria-pressed="true"] {
+  background: color-mix(in srgb, var(--color-text-primary) 14%, transparent);
+  border-color: color-mix(in srgb, var(--color-border-subtle) 120%, transparent);
+}
+
+.badge {
+  height: 1.75rem; /* 28px */
+  padding: 0 calc(var(--space-sm) + var(--space-2xs)); /* 10px */
+
+  display: inline-flex;
+  align-items: center;
+
+  border-radius: var(--radius-xl);
+  border: 1px solid color-mix(in srgb, var(--color-border-subtle) 90%, transparent);
+  background: color-mix(in srgb, var(--color-bg-page) 70%, #000 30%);
+
+  font-size: var(--text-xs);
+  color: color-mix(in srgb, var(--color-text-primary) 85%, transparent);
+}
+
+.help {
+  margin: 0;
+  font-size: var(--text-xs);
+  line-height: 1.4;
+  color: var(--color-text-muted);
+}
+
+.footerHint {
+  margin-top: calc(var(--space-md) - var(--space-2xs)); /* 14px */
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+.stage {
+  position: relative;
+  overflow: hidden;
+}
+
+.canvasWrap {
+  width: 100%;
+  height: 100%;
+}
+
+.canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+
+  /* helps wheel/pan feel native; actual wheel handled manually */
+  touch-action: none;
+  cursor: crosshair;
+}

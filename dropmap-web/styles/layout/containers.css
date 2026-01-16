@@ -1,0 +1,36 @@
+/* Yhteiset säännöt kaikille containereille */
+.container,
+.container-xs,
+.container-sm,
+.container-md,
+.container-lg,
+.container-xl,
+.container-full {
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: var(--space-lg);
+}
+
+/* Leveydet */
+.container      { max-width: var(--container-lg); }
+.container-xs   { max-width: var(--container-xs); }
+.container-sm   { max-width: var(--container-sm); }
+.container-md   { max-width: var(--container-md); }
+.container-lg   { max-width: var(--container-lg); }
+.container-xl   { max-width: var(--container-xl); }
+
+/* Täysleveä, mutta silti “sivupadding” */
+.container-full { max-width: none; }
+
+/* Halutessa: tiukempi padding isoilla ruuduilla */
+@media (min-width: 64rem) {
+  .container,
+  .container-xs,
+  .container-sm,
+  .container-md,
+  .container-lg,
+  .container-xl,
+  .container-full {
+    padding-inline: var(--space-xl);
+  }
+}

@@ -1,0 +1,39 @@
+:root {
+  /* =========================
+     MOTION / EFFECT TOKENS
+     ========================= */
+
+  /* durations */
+  --duration-fast: 120ms;
+  --duration-normal: 220ms;
+  --duration-slow: 360ms;
+
+  /* easing */
+  --easing-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --easing-emphasized: cubic-bezier(0.2, 0, 0, 1);
+
+  /* =========================
+     BLUR
+     ========================= */
+  --blur-xs: 2px;
+  --blur-sm: 4px;
+  --blur-md: 8px;
+  --blur-lg: 16px;
+  --blur-xl: 24px;
+
+  /* =========================
+     SATURATION
+     ========================= */
+  --saturation-muted: 0.9;
+  --saturation-normal: 1;
+  --saturation-boost: 1.15;
+}
+
+
+/* themes/dark.css */
+@media (prefers-color-scheme: dark) {
+    :root {
+    --blur-md: 12px;
+    --saturation-boost: 1.05;
+    }
+}

@@ -1,0 +1,25 @@
+:root {
+  /* Font families */
+  --font-sans: ui-sans-serif, system-ui, -apple-system,
+               BlinkMacSystemFont, "Segoe UI", Roboto,
+               "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+
+  --font-mono: ui-monospace, SFMono-Regular, Menlo,
+               Monaco, Consolas, "Liberation Mono", monospace;
+
+  /* Font sizes */
+  --text-xs: 0.75rem;    /* 12px (PUUTTUI, mutta käytössä header.css:ssä) */
+  --text-sm: 0.875rem;   /* 14px */
+  --text-base: 1rem;     /* 16px */
+  --text-md: 1.125rem;   /* 18px */
+  --text-lg: 1.25rem;    /* 20px */
+  --text-xl: 1.5rem;     /* 24px */
+  --text-2xl: 1.875rem;  /* 30px */
+  --text-3xl: 2.25rem;   /* 36px */
+  --text-4xl: 3rem;      /* 48px */
+
+  /* Line heights */
+  --line-tight: 1.15;
+  --line-normal: 1.5;
+  --line-relaxed: 1.7;
+}

@@ -1,0 +1,73 @@
+/* =====================================================
+   BASE — element-level defaults
+   ===================================================== */
+
+/* 1) Document */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-bg-page);
+  color: var(--color-text-primary);
+}
+
+/* 2) Links */
+a {
+  color: inherit;
+  text-decoration-color: currentColor;
+}
+
+/* 3) Lists */
+ul,
+ol {
+  list-style-position: outside;
+}
+
+/* Utility pattern: opt-in list reset */
+ul[role="list"],
+ol[role="list"] {
+  list-style: none;
+}
+
+/* 4) Images */
+img {
+  vertical-align: middle;
+}
+
+/* 5) Horizontal rule */
+hr {
+  margin-block: var(--space-xl);
+}
+
+/* 6) Selection */
+::selection {
+  background-color: var(--color-accent);
+  color: var(--color-text-on-accent);
+}
+
+/* 7) Forms (high-level only; details in components/forms.css) */
+input,
+textarea,
+select {
+  background-color: var(--color-bg-surface);
+  color: var(--color-text-primary);
+}
+
+/* 8) Tables (structural only) */
+table {
+  width: 100%;
+}
+
+th,
+td {
+  text-align: left;
+  vertical-align: top;
+}
+
+/* 9) Code blocks */
+pre {
+  background-color: var(--color-bg-surface);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+}

@@ -1,0 +1,74 @@
+/* =====================================================
+   TYPOGRAPHY — base text system
+   ===================================================== */
+
+/* 1) Font rendering & defaults */
+body {
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: var(--line-normal);
+  color: var(--color-text-primary);
+}
+
+/* 2) Headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  line-height: var(--line-tight);
+  letter-spacing: -0.02em;
+  color: var(--color-text-primary);
+}
+
+/* Heading scale */
+h1 {
+  font-size: var(--text-4xl);
+}
+h2 {
+  font-size: var(--text-3xl);
+}
+h3 {
+  font-size: var(--text-2xl);
+}
+h4 {
+  font-size: var(--text-xl);
+}
+h5 {
+  font-size: var(--text-lg);
+}
+h6 {
+  font-size: var(--text-md);
+}
+
+/* 3) Paragraphs */
+p {
+  font-size: var(--text-base);
+  line-height: var(--line-relaxed);
+  color: var(--color-text-secondary);
+}
+
+/* 4) Small text */
+small {
+  font-size: var(--text-sm);
+  line-height: var(--line-normal);
+}
+
+/* 5) Strong / emphasis */
+strong {
+  font-weight: 600;
+}
+
+em {
+  font-style: italic;
+}
+
+/* 6) Code / mono */
+code,
+pre {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+}
